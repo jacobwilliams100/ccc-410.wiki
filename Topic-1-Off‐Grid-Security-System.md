@@ -4,7 +4,7 @@ While currently available models of handheld GPS navigators are convenient, reli
 
 **Proposed Solution**
 
-Obviously, handheld GPS devices rely on proprietary technology with no open source alternative. However, I want to design a device of this sort using commercial off-the-shelf (COTS) components and free, opens-source software (FOSS) wherever possible. As for hardware, a single-board computer such as a raspberry pi, with off-the-shelf GPS module(s) and 3D-printed housing suits this purpose. The physical design will put an emphasis on reliability and efficiency, to last for several days without charging and withstand harsh outdoor conditions. For software, I would like to implement navigation using open-source maps
+Obviously, handheld GPS devices rely on proprietary technology with no open source alternative. However, I want to design a device of this sort using commercial off-the-shelf (COTS) components and free, opens-source software (FOSS) wherever possible. As for hardware, a single-board computer such as a raspberry pi, with off-the-shelf GPS module(s) and 3D-printed housing suits this purpose. The physical design will put an emphasis on reliability and efficiency, to last for several days without charging and withstand harsh outdoor conditions. For software, I would like to implement navigation using open-source maps. If possible, I would also like to implement other common handheld GPS features such as weather information from NOAA satellites.
 
 **Scope**
 
@@ -18,6 +18,6 @@ Obviously, handheld GPS devices rely on proprietary technology with no open sour
  
 * Implementation of navigation using open-source maps
 
-* Other features worth exploring if time allows: weather data from MOAA
+* Other features worth exploring if time allows: weather data from MOAA, satellite communication, 
 
 **References**
