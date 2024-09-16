@@ -7,6 +7,6 @@
 * Scope
 * References
 
-[Topic 1: Open‐Source GPS Navigator](https://github.com/jacobwilliams100/ccc-410/wiki/Topic-1-Open%E2%80%90Source-GPS-Navigator)
+### [Topic 1: Open‐Source GPS Navigator](https://github.com/jacobwilliams100/ccc-410/wiki/Topic-1-Open%E2%80%90Source-GPS-Navigator)
 
-[Topic 2 Off‐Grid Video Surveillance](https://github.com/jacobwilliams100/ccc-410/wiki/Topic-2-Off%E2%80%90Grid-Video-Surveillance)
+### [Topic 2 Off‐Grid Video Surveillance](https://github.com/jacobwilliams100/ccc-410/wiki/Topic-2-Off%E2%80%90Grid-Video-Surveillance)
