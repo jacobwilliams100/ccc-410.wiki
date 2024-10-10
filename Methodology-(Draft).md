@@ -4,7 +4,7 @@ Since [Organic Maps](https://github.com/jacobwilliams100/ccc-410/wiki/Literature
 
 ## Learning the Organic Maps Codebase
 
-In order to know how to implement new features, I will need to spend some time familiarizing myself with the project's codebase. As an open-source project, 
+In order to know how to implement new features, I will need to spend some time familiarizing myself with the project's codebase. As an open-source project, all of the project's code is publicly available on GitHub [1]. It is large and complex, and it will take some time to figure this out. Specifically, I need to figure out which files need to be modified, potential new files that need to be created. The modifications will need to allow the program to interface with a compact hardware QFH antenna, receive and parse weather data from the current location, and display it in a logical way on the Organic Maps GUI. I already found some resources for doing this on an open-source platform [2]. For simplicity's sake, implementation will be limited to the Linux Desktop version of the software for now.
 
 ### Improving my familiarity with C++
 
@@ -17,5 +17,3 @@ https://github.com/organicmaps/organicmaps/tree/master
 2. Autodesk Instructables - Raspberry Pi NOAA Weather Satellite Receiver
 
 https://www.instructables.com/Raspberry-Pi-NOAA-Weather-Satellite-Receiver/
-
-2. 
