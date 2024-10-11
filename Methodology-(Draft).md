@@ -18,6 +18,7 @@ Since Organic Maps is programmed in C++, a programming language I have little ex
 
 Throughout development, I will test features of this implementation for incremental partial functionality. Once I believe the application is feature-complete, I will begin testing its use in the field.
 
+## References
 
 1. GitHub - organicmaps
 
