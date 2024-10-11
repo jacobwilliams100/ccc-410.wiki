@@ -1,10 +1,14 @@
 # Methods for implementing Footpath GPS Navigation with MOAA Weather Satellite Data
 
-Since [Organic Maps](https://github.com/jacobwilliams100/ccc-410/wiki/Literature-Review) already implements most of what [Topic 1] seeks to accomplish, and is open-source in both design and implementation. After an informal testing phase of using the program for day-to-day navigation tasks, I have assessed it as a suitable starting point for integrating footpath navigation with weather data received via satellite from MOAA.
+Since [Organic Maps](https://github.com/jacobwilliams100/ccc-410/wiki/Literature-Review) already implements most of what [Topic 1](https://github.com/jacobwilliams100/ccc-410/wiki#topic-1-opensource-gps-navigator) seeks to accomplish, and is open-source in both design and implementation. After an informal testing phase of using the program for day-to-day navigation tasks, I have assessed it as a suitable starting point for integrating footpath navigation with weather data received via satellite from MOAA.
 
 ## Learning the Organic Maps Codebase
 
-In order to know how to implement new features, I will need to spend some time familiarizing myself with the project's codebase. As an open-source project, all of the project's code is publicly available on GitHub [1]. It is large and complex, and it will take some time to figure this out. Specifically, I need to figure out which files need to be modified, potential new files that need to be created. The modifications will need to allow the program to interface with a compact hardware QFH antenna, receive and parse weather data from the current location, and display it in a logical way on the Organic Maps GUI. I already found some resources for doing this on an open-source platform [2]. For simplicity's sake, implementation will be limited to the Linux Desktop version of the software for now.
+In order to know how to implement new features, I will need to spend some time familiarizing myself with the project's codebase. As an open-source project, all of the project's code is publicly available on GitHub [1]. It is large and complex, and it will take some time to figure this out. Specifically, I need to figure out which files need to be modified, potential new files that need to be created. 
+
+## Outline of Desired Feature Implementation
+
+The modifications will need to allow the program to interface with a compact hardware QFH antenna, receive and parse weather data from the current location, and display it in a logical way on the Organic Maps GUI. I already found some resources for doing this on an open-source platform [2]. For simplicity's sake, implementation will be limited to the Linux Desktop version of the software for now.
 
 ### Improving my familiarity with C++
 
