@@ -8,12 +8,25 @@ In order to know how to implement new features, I will need to spend some time f
 
 ### Improving my familiarity with C++
 
-Since Organic Maps is programmed in C++, a programming language I have little experience with, I will need to improve my skills with this language substantially. To do this,
+Since Organic Maps is programmed in C++, a programming language I have little experience with, I will need to improve my skills with this language substantially. To do this, I will be utilizing tutorials such as learnCPP.com [3] and Stanley Lippmann's C++ Primer textbook [4]. Most of my programming experience is with Java and Python, so this could be challenging.
 
-1. GitHub: organicmaps
+## Testing
+
+Throughout development, I will test features of this implementation for incremental partial functionality. Once I believe the application is feature-complete, I will begin testing its use in the field.
+
+
+1. GitHub - organicmaps
 
 https://github.com/organicmaps/organicmaps/tree/master
 
 2. Autodesk Instructables - Raspberry Pi NOAA Weather Satellite Receiver
 
 https://www.instructables.com/Raspberry-Pi-NOAA-Weather-Satellite-Receiver/
+
+3. LearnC++ - Skill Up with Free Tutorials
+
+https://www.learncpp.com/
+
+4. Stanley Lippman - C++ Primer
+
+https://zhjwpku.com/assets/pdf/books/C++.Primer.5th.Edition_2013.pdf
