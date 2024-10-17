@@ -14,21 +14,21 @@ I want to build a system that imitates the
 **Scope**
 
 * Cloud Server hosted on AWS
- * Versatile cloud platform that I am very familiar with
- * Storage for flight logs
- * Backend that processes log information into 
+  * Versatile cloud platform that I am very familiar with
+  * Storage for flight logs
+  * Backend that processes log information into 
 
 * Simple phone application that automatically uploads flight records and video to cloud server
- * Hobbyist drones store flight logs and video on phone
- * Compatibility with Android because that is what I own.
- * If time allows, compatibility with iOS 
+  * Hobbyist drones store flight logs and video on phone
+  * Compatibility with Android because that is what I own.
+  * If time allows, compatibility with iOS 
 
 * Compatibility with Potensic Atom drone model
- * Similar to DJI Drones
- * Less pressure from lawmakers at the moment
- * Never had an official flight log cloud
- * I already own this model and I am most familiar with it
- * If time allows, expand compatibility to other drone models including DJI, FIMI, Autel
+  * Similar to DJI Drones
+  * Less pressure from lawmakers at the moment
+  * Never had an official flight log cloud
+  * I already own this model and I am most familiar with it
+  * If time allows, expand compatibility to other drone models including DJI, FIMI, Autel
 
 * Automatically sync flight records and 
 
