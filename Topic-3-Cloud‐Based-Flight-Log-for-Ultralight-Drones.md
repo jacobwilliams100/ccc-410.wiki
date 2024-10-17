@@ -1,6 +1,4 @@
 
-Under pressure from United States lawmakers, DJI 
-
 **Problem Statement**
 
 As a hobby, I like to fly drones. In particular, I fly ultralight quadcopter drones, which weigh less than 250 grams. This category is attractive to hobbyists drone pilots such as myself because they are inexpensive and are exempt from many regulations, lacking the requirement for registration with the Federal Aviation Administration. Despite their small size and low cost, some ultralight drones contain some advanced features such as Global Navigation Satellite System (GNSS) positioning, high-definition cameras, and extended flight range of multiple kilometers.
@@ -13,7 +11,9 @@ However, this has left pilots without the functionality of cloud-based recording
 
 **Proposed Solution**
 
-I want to build a system that leverages a commercial clout platform to provide functionality similar to DJI's cloud. It will automatically upload flight record data and video recordings to the cloud platform, process them in some kind of backend system, and and allow the user to view them using a user-friendly webpage
+I want to build a system that leverages a commercial clout platform to provide functionality similar to DJI's cloud. It will automatically upload flight record data and video recordings to the cloud platform, process them in some kind of backend system, and and allow the user to view them using a user-friendly webpage. The backend will convert raw flight data into a path visually displayed on a map, as well as provide key metrics about flights such as max altitude, distance traveled, and average speed. The web frontend should allow the user to view this data, as well as stream playback of the flight. If possible, the user should be able to do both at the same time if they desire, synchronizing the flight's video with its position on the map. The user should be able to download data and video recordings from the site. Lastly, the system must be secure, encrypting traffic with TLS/SSL only allowing authorized access to users with a valid username and password.
+
+I no longer own any DJI drone, so I will be building this system around what I have, a Potensic Atom, but I would like the system to be compatible with other popular models if time allows.
 
 **Scope**
 
