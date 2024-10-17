@@ -16,10 +16,12 @@ I want to build a system that imitates the
 * Cloud Server hosted on AWS
   * Versatile cloud platform that I am very familiar with
   * Storage for flight logs
-  * Backend that processes log information into 
+  * Backend that processes log information into readable data
+  * Frontend webpage that allows user to view video recordings and flight records on map
+    * If time allows, ability to sync video to map position
 
 * Simple phone application that automatically uploads flight records and video to cloud server
-  * Hobbyist drones store flight logs and video on phone
+  * Hobbyist drones store flight logs and video recordings on phone
   * Compatibility with Android because that is what I own.
   * If time allows, compatibility with iOS 
 
@@ -29,8 +31,6 @@ I want to build a system that imitates the
   * Never had an official flight log cloud
   * I already own this model and I am most familiar with it
   * If time allows, expand compatibility to other drone models including DJI, FIMI, Autel
-
-* Automatically sync flight records and 
 
 **References**
 
