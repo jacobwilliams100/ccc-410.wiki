@@ -5,15 +5,15 @@ Under pressure from United States lawmakers, DJI
 
 As a hobby, I like to fly drones. In particular, I fly ultralight quadcopter drones, which weigh less than 250 grams. This category is attractive to hobbyists drone pilots such as myself because they are inexpensive and are exempt from many regulations, lacking the requirement for registration with the Federal Aviation Administration. Despite their small size and low cost, some ultralight drones contain some advanced features such as Global Navigation Satellite System (GNSS) positioning, high-definition cameras, and extended flight range of multiple kilometers.
 
-Many pilots like keeping records of their flights using their drone's GNSS coordinates and related information. They also like recording video from their drone's onboard camera. DJI, the manufacturer of the most popular ultralight drones, 
+Many pilots like keeping records of their flights using their drone's GNSS coordinates and related information. They also like recording video from their drone's onboard camera. DJI, the manufacturer of the most popular ultralight drones, included an optional feature called Flight Records Sync which automatically uploaded flight data and video to their cloud, where the pilot could view it from the mobile app or web browser later. It would show a flight path on a map, metrics about their flights such as max altitude and distance traveled, and allowed users to view flight video recordings saved there.
 
 The hobbyist drone industry is dominated by Chinese manufacturers. This is especially true in the ultralight drone segment, where, as far as I can tell, every sub-250g drone available at retail is sold or manufactured by a Chinese company. This is because of low manufacturing costs and scale of supply chain. Due to the data and imagery these drones can record, they have become a topic of national security concern in the United States. For years, US lawmakers have threatened to ban the sale of hobbyist drones from the most popular manufacturer, DJI. To comply with political pressure, DJI shut down its proprietary flight record cloud, and reportedly deleted all records and video stored there.
 
-However, this has left users without this 
+However, this has left pilots without the functionality of cloud-based recording and viewing for flight records and video recordings.
 
 **Proposed Solution**
 
-I want to build a system that leverages a popular cloud platform to 
+I want to build a system that leverages a commercial clout platform to provide functionality similar to DJI's cloud. It will automatically upload flight record data and video recordings to the cloud platform, process them in some kind of backend system, and and allow the user to view them using a user-friendly webpage
 
 **Scope**
 
@@ -31,11 +31,11 @@ I want to build a system that leverages a popular cloud platform to
   * If time allows, compatibility with iOS 
 
 * Compatibility with Potensic Atom drone model
-  * Similar to DJI Drones
+  * Very similar to DJI Drones
   * Less pressure from lawmakers at the moment
   * Never had an official flight log cloud
   * I already own this model and I am most familiar with it
-  * If time allows, expand compatibility to other drone models including DJI, FIMI, Autel
+  * If time allows, expand compatibility to other drone models including DJI, FIMI, Autel, cFly
 
 **References**
 
