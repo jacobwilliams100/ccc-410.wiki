@@ -3,13 +3,17 @@ Under pressure from United States lawmakers, DJI
 
 **Problem Statement**
 
-As a hobby, I like to fly drones. In particular, I fly ultralight drones, which weigh less than 250 grams. This category is attractive to hobbyists drone pilots such as myself because they are inexpensive and are exempt from many regulations, lacking the requirement for registration with the Federal Aviation Administration. Despite their small size and low cost, some ultralight drones contain some advanced features such as Global Navigation Satellite System (GNSS) positioning, high-definition cameras, and extended flight range of multiple kilometers.
+As a hobby, I like to fly drones. In particular, I fly ultralight quadcopter drones, which weigh less than 250 grams. This category is attractive to hobbyists drone pilots such as myself because they are inexpensive and are exempt from many regulations, lacking the requirement for registration with the Federal Aviation Administration. Despite their small size and low cost, some ultralight drones contain some advanced features such as Global Navigation Satellite System (GNSS) positioning, high-definition cameras, and extended flight range of multiple kilometers.
 
-The hobbyist drone industry is dominated by Chinese manufacturers. This is especially true in the ultralight drone segment, where, as far as I can tell, every sub-250g drone available at retail is sold or manufactured by a Chinese company. This is because of low manufacturing costs and scale of supply chain. Due to the data and imagery these drones can record, they have become a topic of national security concern in the United States. For years, US lawmakers have threatened to ban the sale of hobbyist drones from the most popular manufacturer, DJI. To comply with political pressure, DJI shut down its proprietary flight record cloud, and reportedly deleted all records stored there.
+Many pilots like keeping records of their flights using their drone's GNSS coordinates and related information. They also like recording video from their drone's onboard camera. DJI, the manufacturer of the most popular ultralight drones, 
+
+The hobbyist drone industry is dominated by Chinese manufacturers. This is especially true in the ultralight drone segment, where, as far as I can tell, every sub-250g drone available at retail is sold or manufactured by a Chinese company. This is because of low manufacturing costs and scale of supply chain. Due to the data and imagery these drones can record, they have become a topic of national security concern in the United States. For years, US lawmakers have threatened to ban the sale of hobbyist drones from the most popular manufacturer, DJI. To comply with political pressure, DJI shut down its proprietary flight record cloud, and reportedly deleted all records and video stored there.
+
+However, this has left users without this 
 
 **Proposed Solution**
 
-I want to build a system that imitates the 
+I want to build a system that leverages a popular cloud platform to 
 
 **Scope**
 
@@ -17,8 +21,9 @@ I want to build a system that imitates the
   * Versatile cloud platform that I am very familiar with
   * Storage for flight logs
   * Backend that processes log information into readable data
-  * Frontend webpage that allows user to view video recordings and flight records on map
+  * Frontend HTML website that allows user to view video recordings (and download them) and flight records on map
     * If time allows, ability to sync video to map position
+  * System hardened against common security threats
 
 * Simple phone application that automatically uploads flight records and video to cloud server
   * Hobbyist drones store flight logs and video recordings on phone
