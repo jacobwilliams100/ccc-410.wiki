@@ -31,3 +31,7 @@ Because the two commercial products that implement this are enterprise products 
 ### Developing Support Scripting
 
 To do this, we need to figure out a method for getting potdroneflightparser to process new flight logs as they are uploaded, and getting the processed flight logs stored in a SQL (MariaDB) database for the frontend server to display.
+
+## TLS/SSL Encryption for the frontend server
+
+Becuase this 
