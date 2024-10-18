@@ -1,6 +1,6 @@
 # Review of Prior Work on Cloud-Based Drone Data Logging
 
-AirData UAV
+There are a handful of commercial programs that provide cloud-based storage and viewing for flight logs. The leading program in this space is called Airdata UAV. It has implemented some very advanced features such as wind and weather data and management features for operating a large fleet of drones, making it suitable for enterprise use. It is a proprietary system and utilizes a freemium business model. However, the free version provides only basic logging for a limited number of flights, is supported by ads, and can take a while to process data because it de-prioritizes processing for free users [1]. More importantly, video storage and playback is not supported for any tier of the program [2].
 
 DroneDeploy
 
@@ -12,4 +12,8 @@ Hobbyist Koen Aerts and other contributors have created an open-source program c
 
 ## References
 
-1. GitHub - koen-arts/potdroneflightparser https://github.com/koen-aerts/potdroneflightparser
+1. https://airdata.com/pricing
+
+2. https://app.airdata.com/wiki/Notifications/Video+cache+has+stopped+because+there+is+not+enough+storage+space.+You+can+enable+Auto+Cache+Clear+or+manually+delete+cache+to+get+enough+space
+
+. GitHub - koen-arts/potdroneflightparser https://github.com/koen-aerts/potdroneflightparser
