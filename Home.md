@@ -15,8 +15,12 @@
 
 ### [Literature Review 1: Review of Prior Work on Open-Source GPS Navigation](https://github.com/jacobwilliams100/ccc-410/wiki/Literature-Review)
 
-### [Literature Review 2: Review of Prior Work on Cloud-Based Drone Data Logging](https://github.com/jacobwilliams100/ccc-410/wiki/Literature-Review-2)
-
 ### [Methodology Draft 1: Methods for implementing Footpath GPS Navigation with MOAA Weather Satellite Data](https://github.com/jacobwilliams100/ccc-410/wiki/Methodology-(Draft))
 
-### [Methodology Draft 2]()
+## At this point, I ran into issues that made me reconsider my first idea due to my lack of confidence in the necessary skills, and began exploring a different, related idea better suited to my skillset.
+
+### [Topic 3: Cloud‐Based Flight Log for Ultralight Drones](https://github.com/jacobwilliams100/ccc-410/wiki/Topic-3-Cloud%E2%80%90Based-Flight-Log-for-Ultralight-Drones)
+
+### [Literature Review 2: Review of Prior Work on Cloud-Based Drone Data Logging](https://github.com/jacobwilliams100/ccc-410/wiki/Literature-Review-2)
+
+### [Methodology Draft 2: Methods for Implementing Cloud-Based Flight Logging for Ultralight Hobbyist Drones](https://github.com/jacobwilliams100/ccc-410/wiki/Methodology-Draft-(2))
