@@ -13,7 +13,7 @@ However, this has left pilots without the functionality of cloud-based recording
 
 I want to build a system that leverages a commercial clout platform to provide functionality similar to DJI's cloud. It will automatically upload flight record data and video recordings to the cloud platform, process them in some kind of backend system, and and allow the user to view them using a user-friendly webpage. The backend will convert raw flight data into a path visually displayed on a map, as well as provide key metrics about flights such as max altitude, distance traveled, and average speed. The web frontend should allow the user to view this data, as well as stream playback of the flight. If possible, the user should be able to do both at the same time if they desire, synchronizing the flight's video with its position on the map. The user should be able to download data and video recordings from the site. Lastly, the system must be secure, encrypting traffic with TLS/SSL only allowing authorized access to users with a valid username and password.
 
-I no longer own any DJI drone, so I will be building this system around what I have, a Potensic Atom, but I would like the system to be compatible with other popular models if time allows.
+I no longer own any DJI drones, so I will be building this system around what I have, a Potensic Atom, but I would like the system to be compatible with other popular models if time allows.
 
 **Scope**
 
@@ -39,14 +39,16 @@ I no longer own any DJI drone, so I will be building this system around what I h
 
 **References**
 
+The Best Drones for Photos and Video - New York Times - Wirecutter
 https://www.nytimes.com/wirecutter/reviews/best-drones/
 
+Why China’s Dominance in Commercial Drones has Become a Global Security Matter - MIT Technology Review
 https://www.technologyreview.com/2024/06/26/1094249/china-commercial-drone-dji-security/
 
 Best Consumer Drones Not Made in China? (YDQA Ep 75) - Drone Launch Academy - Youtube
 https://www.youtube.com/watch?v=4w2yy3yjzso
 
-Global Times - Reported US delays on DJI drone ban 'underscore demand for Chinese products'
+Global Times - Reported US delays on DJI Drone Ban 'Underscore Demand for Chinese Croducts'
 https://www.globaltimes.cn/page/202407/1316167.shtml
 
 DJI to Disable Flight Records Sync in the U.S. and Remove Thumbnail Previews Globally
@@ -54,3 +56,6 @@ https://viewpoints.dji.com/blog/dji-to-disable-flight-record-sync-in-the-us
 
 DroneDJ - New DJI policy: No flight record syncing for US drone pilots
 https://dronedj.com/2024/06/07/dji-drone-ban-flight-record/
+
+DJI Help Center - How does DJI Fly/DJI GO 4 synchronize flight records? 
+https://support.dji.com/help/content?customId=en-us03400006773&spaceId=34&re=ID&lang=en
