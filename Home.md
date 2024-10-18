@@ -6,8 +6,6 @@
 
 * [Topic 2: Off‐Grid Video Surveillance](https://github.com/jacobwilliams100/ccc-410/wiki/Topic-2-Off%E2%80%90Grid-Video-Surveillance)
 
-### [Topic 3: Cloud‐Based Flight Log for Ultralight Drones](https://github.com/jacobwilliams100/ccc-410/wiki/Topic-3-Cloud%E2%80%90Based-Flight-Log-for-Ultralight-Drones)
-
 ### [Literature Review 1: Review of Prior Work on Open-Source GPS Navigation](https://github.com/jacobwilliams100/ccc-410/wiki/Literature-Review)
 
 ### [Methodology Draft 1: Methods for implementing Footpath GPS Navigation with MOAA Weather Satellite Data](https://github.com/jacobwilliams100/ccc-410/wiki/Methodology-(Draft))
