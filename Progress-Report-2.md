@@ -22,5 +22,19 @@ untar'ing the source code
 
 ![image](https://github.com/user-attachments/assets/0d3c40fb-2d4a-4d10-bc86-779ee737b19a)
 
+### Changing python version to 3.11
 
+potdronflightparser is dependent on an old version of python (version 3.11) so we need to switch our python version to that first.
+
+![image](https://github.com/user-attachments/assets/fa0245c1-b238-4eea-bda3-356c323f82cb)
+
+We install deadsnakes ppa as a way of getting old python version
+
+![image](https://github.com/user-attachments/assets/aa15f99f-ef16-4d1b-95f9-3461f73077d9)
+
+![image](https://github.com/user-attachments/assets/3f3096d0-232d-4d08-b75c-4ffd9aab973a)
+
+We also need ```python3-venv```
+
+![image](https://github.com/user-attachments/assets/f9092b49-fba8-4cdd-a14f-4e2a00d2420e)
 
