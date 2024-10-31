@@ -60,4 +60,47 @@ At this point, I got an error that I couldn't figure out how to solve, so instea
 
 ![image](https://github.com/user-attachments/assets/6b41526d-5cdb-4f69-b936-024322df47ea)
 
+![image](https://github.com/user-attachments/assets/247029f9-3f39-4a94-a243-20418c2225b4)
+
+Installing requirements...
+
+![image](https://github.com/user-attachments/assets/36b7e289-7104-4691-8491-516f7f327875)
+
+![image](https://github.com/user-attachments/assets/da90eccb-7827-4cb7-9d17-3775dab9048a)
+
+bingo!
+
+![image](https://github.com/user-attachments/assets/6cb1ce3e-00b7-4ac7-aaf4-15fbfdc3858d)
+
+Uploading a couple logs to google drive (for now) for testing
+
+![image](https://github.com/user-attachments/assets/6246b1a4-682c-4b22-8d4c-2f5f64501731)
+
+Downloading logs to Linux VM
+
+![image](https://github.com/user-attachments/assets/43501f01-0500-4f2e-8a80-173f7e14d13e)
+
+Importing Flight log to potdroneflightparser
+
+![image](https://github.com/user-attachments/assets/38095c9f-0a20-448a-a6fe-6db93857660e)
+
+![image](https://github.com/user-attachments/assets/901dbb98-e9b7-470e-80a3-64cf952989b2)
+
+Viewing logs
+
+I can view information about a flight I took over at Shelburne Bay Park yesterday
+
+![image](https://github.com/user-attachments/assets/1dc022a4-5141-4f26-8611-77dadd7d1c38)
+
+Exporting data as KML
+
+![image](https://github.com/user-attachments/assets/2c095bb5-23f6-4bba-a920-da685c97b945)
+
+# Key takeaways:
+
+The existence of KML files has changed how I think the backend should work. It allows potdroneflightparser to export the flight log as a set of lines on a map, meaning that we do not need to develop this part ourselves. I no longer think it makes sense to store the flight logsin a database format, and instead, I think they should be stored in a network file share or perhaps an AWS S3 bucket.
+
+## Next Steps:
+
+I want to focus on creating a webpage that will load a flight log (in kml format) and display the path on a map. For now, I will hardcode an area for it to focus on, but eventually, it should be able to automatically decide where to focus based on the relative locations of the coordinates in the KML file. Something simple, like centering the map of the controller location with boundaries of two miles in each direction probably makes sense considering this drone only has a range of a couple miles anyway.
 
