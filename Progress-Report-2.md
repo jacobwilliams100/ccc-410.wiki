@@ -38,3 +38,22 @@ We also need ```python3-venv```
 
 ![image](https://github.com/user-attachments/assets/f9092b49-fba8-4cdd-a14f-4e2a00d2420e)
 
+Changing default python version to 3.11
+
+![image](https://github.com/user-attachments/assets/7dfe9535-67a1-4b2b-986c-fe4110a7286e)
+
+![image](https://github.com/user-attachments/assets/c4f8a527-467e-409a-b6f1-b6903165b059)
+
+Updating pip because we need this.
+
+![image](https://github.com/user-attachments/assets/eea86482-b60a-45ed-bdab-10f77a81a53d)
+
+### Installing potdroneflightparser
+
+Installing dependencies
+
+![image](https://github.com/user-attachments/assets/55d48b7c-ba15-4d68-aaec-4894b0862b81)
+
+Try starting up the program
+
+
