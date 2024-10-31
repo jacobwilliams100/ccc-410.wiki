@@ -56,4 +56,8 @@ Installing dependencies
 
 Try starting up the program
 
+At this point, I got an error that I couldn't figure out how to solve, so instead I tried repeating the above steps on a distribution that comes with python 3.11 by default, **Ubuntu 23.10**
+
+![image](https://github.com/user-attachments/assets/6b41526d-5cdb-4f69-b936-024322df47ea)
+
 
