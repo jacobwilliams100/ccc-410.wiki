@@ -22,3 +22,11 @@ Enabling Static Website Hosting
 
 ![image](https://github.com/user-attachments/assets/475fb5ce-d2ca-411b-b20a-c452de4357b8)
 
+Opening Access to Public
+
+![image](https://github.com/user-attachments/assets/9249fadc-d171-4c3b-b17b-dca97042195f)
+
+Editing Permissions Policy
+
+![image](https://github.com/user-attachments/assets/6f33b16c-52dd-4fc3-8766-c47f29e371fe)
+
