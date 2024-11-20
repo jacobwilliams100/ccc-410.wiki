@@ -16,3 +16,9 @@ Uploading to AWS S3 Bucket
 
 ![image](https://github.com/user-attachments/assets/0802cd08-8be0-4238-9939-b2230ea0f889)
 
+![image](https://github.com/user-attachments/assets/469a7f4a-4659-4bed-8801-cd8761a24b97)
+
+Enabling Static Website Hosting
+
+![image](https://github.com/user-attachments/assets/475fb5ce-d2ca-411b-b20a-c452de4357b8)
+
