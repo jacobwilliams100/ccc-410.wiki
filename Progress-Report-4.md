@@ -1,1 +1,18 @@
-I am working on stuff
+Hosting the prototype app in an AWS S3 Bucket
+
+Creating S3 Bucket storage
+
+![image](https://github.com/user-attachments/assets/a42f22b7-bb12-4c01-b6d0-d5ef96ad6665)
+
+Enabling Static web Hosting
+
+![image](https://github.com/user-attachments/assets/6b95cff1-3ae1-4c5b-b167-ab6bfc8a56f4)
+
+Using VMWare share to move prototype dronenex.us to host PC
+
+![image](https://github.com/user-attachments/assets/5c5bddaf-0b92-482a-90cd-e836dc53c337)
+
+Uploading to AWS S3 Bucket
+
+![image](https://github.com/user-attachments/assets/0802cd08-8be0-4238-9939-b2230ea0f889)
+
