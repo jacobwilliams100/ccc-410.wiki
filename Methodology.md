@@ -2,14 +2,14 @@
 
 ## Dual Infrastructure
 
-I have chosen Amazon Web Services (AWS) as the public cloud platform for this project because it is versatile and I have substantial familiarity with using it. I minored in cloud computing at Northern Virginia Community College, and took multiple classes focused on AWS. However, I want to open the possibility of Dronenex.us being ported to other platforms such as Google Cloud, or even a self-hosted home server environment. I plan on using some unique AWS features such as S3 Buckets and S3 Static Web Pages in place of additional VMs. Because of this, I am planning two separate "builds" of dronenex.us: a more efficient "AWS-managed" version that is more efficient, and a "generic" version that can be implemented on other platforms.
+I have chosen Amazon Web Services (AWS) as the public cloud platform for this project because it is versatile and I have substantial familiarity with using it. I minored in cloud computing at Northern Virginia Community College, and took multiple classes focused on AWS. However, I want to open the possibility of Dronenex.us being ported to other platforms such as Google Cloud, or even a self-hosted home server environment. I plan on using some unique AWS features such as S3 Buckets and S3 Static Websites in place of additional VMs. Because of this, I am planning two separate "builds" of dronenex.us: a more efficient "AWS-managed" version that is more efficient, and a "generic" version that can be implemented on other platforms.
 
 ### AWS-Managed build
 
 * 2 AWS S3 Buckets
 ** 1 for storing raw flight logs and videos, which the user's phone directly uploads to
 ** 1 for storing the web directory with processed and organized flight logs and video
-*** Configured for static web hosting
+*** Configured as static website
 * 1 backend server running PotDroneFlightParser-DNXS to process and organize flight logs and videos
 ** Ubuntu 23.10
 ** 4GB RAM, 2 vCPUs for now
@@ -58,7 +58,7 @@ The other problem is that, in my opinion, PotDroneFlightParser stores too many s
 * Drone landing location
 * Pilot's control location
 
-Lastly, PotDroneFlightParse-DNXS will create a folder in the web directory for each individual flight, where it will store that flight KML, along with the video file for that flight if it exists (a video is not recorded for every flight). It will match the video to the flight by determining which KML file's timestamp most closely.
+Lastly, PotDroneFlightParse-DNXS will create a folder in the web directory on the cloud storage for each individual flight, where it will store that flight KML, along with the video file for that flight if it exists (a video is not recorded for every flight). It will match the video to the flight by determining which KML file's timestamp most closely.
 
 ### Performance Optimization
 
@@ -72,24 +72,55 @@ My original plan was to store flight logs in a relational database and display t
 
 For the "Generic" build, this will be achieved using a dedicated web server running Ubuntu server version 23.10 and Apache. This is a bit more involved, but offers more customization and finely-grained security controls with modules such as mod_auth_basic and mod_security. This build also has the advantage of being easy to port to non-AWS platforms.
 
-For the "AWS-Managed" build, this will be achieved using a static web page hosted out of an S3 Bucket, a proprietary AWS feature. It handles security using AWS security policies which are written in JSON. I have not yet implemented this beyond a very basic, insecure public "allow all" policy. This needs to be set up to only allow authorized users to read the site after logging in.
+For the "AWS-Managed" build, this will be achieved using a static web site hosted out of an S3 Bucket, a proprietary AWS feature. It handles security using AWS security policies which are written in JSON. I have not yet implemented this beyond a very basic, insecure public "allow all" policy. This needs to be set up to only allow authorized users to read the site after logging in.
 
 ![image](https://github.com/user-attachments/assets/82f2c29a-ce70-4f37-943e-9c7738746960)
 
-# Javascript, Leaflet, Leaflet-KML, and OpenStreetMap
+Lastly, the website will have an additional, static page containing legal and safety information about flying drones, with links to where users can learn more about regional laws, find the locations of no-fly zones. This is to help encourage users to fly their drones in a safe and lawful manner, because when people break laws or fly drones unethically, it reflects poorly on the community.
 
-The client-side processing will be handled using Javascript, which allows scripts to be processed on the client's device. Nothing needs to be added to the web directory to make it function on its own.
+# Javascript, Leaflet, OpenStreetMap, and Leaflet-KML
 
-The web directory must contain Volodymyr Agafonkin's open-source **Leaflet** library in its root directory. Leaflet is an easy way to build interactive maps, which 
+The client-side processing will be handled using Javascript, which allows scripts to be processed on the client's device. Nothing needs to be added to the web directory to make it function on its own, as the user's web browser handles the javascript portion of HTML sites.
 
-It must also include Windycom's open-source Leaflet plugin, **Leaflet-KML** to allow KML 
+The web directory must contain Volodymyr Agafonkin's open-source **Leaflet** library in its root directory. Leaflet is used for creating interactive maps with Javascript. Leaflet maps include controls like zooming and panning.
+
+A layer must also be added the the Leaflet map that links to a tile-based map provider such as Google Maps. This serves as the background to the lines and other elements from the KML files. It adds context to the elements, showing which geographic features the drone was flown around. I have chosen to use OpenStreetMaps because it is lightweight, aesthetically clean, and I respect its open-source nature. Plus, it works on mobile without any extra configuration.
+
+Lastly, the web directory must also include Windycom's open-source Leaflet plugin, **Leaflet-KML** to allow Leaflet to draw a layer on top of the tile map layer to display the lines and elements from the KML file on top.
+
+Together, this creates an interactive, intuitive, and aesthetically-appealing map showing the flight path of an individual drone flight.
+
+I have implemented a flawed, but functioning version of this with [index.html](https://github.com/jacobwilliams100/ccc-410/blob/main/index.html).
+
+It may be demonstrated at: 
+
+http://dronenex.us-test.s3-website-us-east-1.amazonaws.com/
 
 ### Web Security
 
+Because Dronenex.us handles personally identifiable information such as location data and video footage that could include identifiable locations and people, it is necessary to restrict website access to require an authenticated user login. The method for implementing this will be different for the "AWS-Managed" and "Generic" builds.
+
+For the "AWS-Managed" build, this will be implemented with Amazon CloudFront, the AWS contend delivery network. Putting the website in a CloudFront deployment allows the addition of a serverless function between CloudFront and the website called a Lambda function. Using this, it is possible to implement some Node.js code to require the user to enter a hardcoded username and password to gain access to the site. In this environment, CloudFront handles SSL/TLS encryption automatically.
+
+For the "Generic" build, this will be implemented differently. Apache 
+
+## Domain Name
+
+Lastly, I plan to purchase a web domain to improve the convenience and legitimacy for my project. This part is not necessary for the application to function, but it is something I want to do out of person interest. Vendors such as GoDaddy and AWS Route 53 will lease me a domain at an affordable price. I will have the registrar to configure their DNS service to associate the domain name with my Apache webserver's public IPV4 service (in the case of the "Generic" build) or my CloudFront distribution URL (in the case of the "AWS-Managed" build). That way, if I want to see my logs or show off this project to others, I can simply type the domain name in any web browser.
+
 ## Summary
 
-The intial "version 1.0" build of Dronenex.us has the following goals:
-* User's phone automatically
+The intial "Version 1.0" build of Dronenex.us has the following goals:
+* User's phone automatically uploads flight logs and videos generated by PotensicPro to cloud storage (when connected to Wi-Fi) using GoodSync
+* PotdroneFlightParser-DNXS is running on the backend server
+  * automatically detects new log .bin files uploaded to cloud storage 
+  * processses them into .kml files
+  * deletes unnecessary KML elements 
+  * splits the day's .kml file into a separate file for each flight 
+  * places each in a separate folder of the web server directory on the cloud storage 
+    * alongside the video file, matched by timestamp.
+* The web server hosts the website out of the cloud storage
+
 
 Version 1.0 Limitations:
 * Drone compatibility limited to Potensic Atom model
