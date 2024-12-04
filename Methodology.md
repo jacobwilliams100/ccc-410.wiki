@@ -15,7 +15,7 @@ I have chosen Amazon Web Services (AWS) as the public cloud platform for this pr
 ** 4GB RAM, 2 vCPUs for now
 ** Not connected to the internet, only the two S3 Buckets
 
-### Generic build
+### Generic Build
 
 * A virtual router using AWS VPC
 * 1 subnet containing 3 EC2 VM instances, each running Ubuntu 23.10
@@ -39,9 +39,9 @@ Potensic Drones are controlled using the proprietary PotensicPro app on Android 
 
 Similarly, the PotensicPro app stores flight video recordings at ```/Android/data/com.potensic.files``` on the controller phone. GoodSync should be configured to store the video files in a separate directory in the cloud storage. There is a hardware limitation relating to this with the Potensic Atom drone model. The drone can record at a framerate of 60 frames per second and 4K resolution, but can only take full advantage of these capabilities when recording to a microSD card onboard the drone. When recording remotely to the user's phone, the recording is limited to 30FPS and 720p. This is a limitation of the drone's transmission hardware which cannot be easily circumvented. For now, this reduced quality is fine. However, if time allows, I would like to add a feature for manually uploading higher-resolution video footage to the site.
 
-## PotDroneFlightParser-DNXS
+## PotDroneFlightParser-DNXS Processing Backend
 
-The more powerful, non-public facing Ubuntu 23.10 VM will run a modified version of Koen Aerts' open-source Python (version 3.11) application PotDroneFlightParser Flight Log Viewer. PotDroneFlightParser is intended to be run as a standalone desktop or mobile application for viewing Potensic Atom flight logs. Koen Aerts reverse-engineered the proprietary encoding for Potensic Atom ```.bin``` log files and created algorithms to convert them into standardized, relatively human-readable Keyhole Markup Language (.kml) files. KML files logically consist of a series of symbols of lines and symbols corresponding to geographic coordinates. PotDroneFlightParser will be modified to function as an automated backend server utility instead of a desktop application. I am more comfortable working with Python than any other programming language, which reduces the difficulty level for this aspect. The modified version will be called PotDroneFlightParse-DNXS.
+The more powerful, non-public facing Ubuntu 23.10 VM will run a modified version of Koen Aerts' open-source Python application PotDroneFlightParser Flight Log Viewer. Python version 3.11 must be installed because it is the only version compatible. PotDroneFlightParser is intended to be run as a standalone desktop or mobile application for viewing Potensic Atom flight logs. Koen Aerts reverse-engineered the proprietary encoding for Potensic Atom ```.bin``` log files and created algorithms to convert them into standardized, relatively human-readable Keyhole Markup Language (.kml) files. KML files logically consist of a series of symbols of lines and symbols corresponding to geographic coordinates. PotDroneFlightParser will be modified to function as an automated backend server utility instead of a desktop application. I am more comfortable working with Python than any other programming language, which reduces the difficulty level for this aspect. The modified version will be called PotDroneFlightParse-DNXS.
 
 ### Automatic Workflow
 
@@ -58,9 +58,35 @@ The other problem is that, in my opinion, PotDroneFlightParser stores too many s
 * Drone landing location
 * Pilot's control location
 
+Lastly, PotDroneFlightParse-DNXS will create a folder in the web directory for each individual flight, where it will store that flight KML, along with the video file for that flight if it exists (a video is not recorded for every flight). It will match the video to the flight by determining which KML file's timestamp most closely.
+
 ### Performance Optimization
 
-Because PotDroneFlightParser-DNXS is intended to run as a backend server utility, certain elements can be stripped away to reduce performance requirements. Once everything is working, 
+Because PotDroneFlightParser-DNXS is intended to run as a backend server utility, certain elements can be stripped away to reduce performance requirements. Once everything is working, I plan to remove UI elements because they are resource-intensive for the low-spec hardware that the back-end will run on. I also want to experiment to see if there is a performance difference between processing flight logs as they are uploaded versus processing them once a day at the same time every day.
+
+## Web Frontend
+
+The frontend portion of Dronenex.us will be a HTML website. The user will be able to view a chronological list of all flights stored on the site. Clicking on a link to a flight will bring the user to a new page which will show the drone's flight on an interactive map. The map will automatically center the pilot's phone location on the map, but the user will be able to scroll around the map and zoom in and out. The page will also show statistics about the flight such as flight duration, max altitude, average speed, and battery consumption. If there is a video recording associated with the flight, the page will also allow the user to watch it. From this page, the user will also be able to download the flight log KML and video if they desire.
+
+My original plan was to store flight logs in a relational database and display them using PHP. However, my discovery of KML files made that plan obsolete, and I believe this will be possible using only client-side processing. I strongly prefer this option because it eliminates the need for a database and allows Dronenex.us to offload some performance load to the user.
+
+For the "Generic" build, this will be achieved using a dedicated web server running Ubuntu server version 23.10 and Apache. This is a bit more involved, but offers more customization and finely-grained security controls with modules such as mod_auth_basic and mod_security. This build also has the advantage of being easy to port to non-AWS platforms.
+
+For the "AWS-Managed" build, this will be achieved using a static web page hosted out of an S3 Bucket, a proprietary AWS feature. It handles security using AWS security policies which are written in JSON. I have not yet implemented this beyond a very basic, insecure public "allow all" policy. This needs to be set up to only allow authorized users to read the site after logging in.
+
+![image](https://github.com/user-attachments/assets/82f2c29a-ce70-4f37-943e-9c7738746960)
+
+## Javascript, Leaflet, Leaflet-KML, and OpenStreetMap
+
+The client-side processing will be handled using Javascript, which functions on the 
+
+The web directory must contain Volodymyr Agafonkin's open-source **Leaflet** library in its root directory. Leaflet is an easy way to build interactive maps, which 
+
+It must also include Windycom's open-source Leaflet plugin, **Leaflet-KML** to allow KML 
+
+### Web Security
+
+## Summary
 
 The intial "version 1.0" build of Dronenex.us has the following goals:
 * User's phone automatically
@@ -70,4 +96,12 @@ Version 1.0 Limitations:
 ** At the time I started this project, this was the only drone I owned
 * Phone compatibility limited to Android
 ** I do not have an iOS device for testing
-* 
+
+## Stretch Goals
+
+If time allows, these are some optional features I would like to implement:
+* Support for other drone models (DJI, cFly, Autel)
+* Support for uploading from iOS devices
+* Official build information for other cloud platforms (Google Cloud, Azure, self-hosted home server)
+* Weather data on flight page for flight's date, time, and location including wind, temperature, and humidity
+** Maybe possible using OpenWeatherMap API
