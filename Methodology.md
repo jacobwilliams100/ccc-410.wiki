@@ -7,33 +7,33 @@ I have chosen Amazon Web Services (AWS) as the public cloud platform for this pr
 ### AWS-Managed build
 
 * 2 AWS S3 Buckets
-** 1 for storing raw flight logs and videos, which the user's phone directly uploads to
-** 1 for storing the web directory with processed and organized flight logs and video
-*** Configured as static website
+  * 1 for storing raw flight logs and videos, which the user's phone directly uploads to
+  * 1 for storing the web directory with processed and organized flight logs and video
+    * Configured as static website
 * 1 backend server running PotDroneFlightParser-DNXS to process and organize flight logs and videos
-** Ubuntu 23.10
-** 4GB RAM, 2 vCPUs for now
-** Not connected to the internet, only the two S3 Buckets
+  * Ubuntu 23.10
+  * 4GB RAM, 2 vCPUs for now
+  * Not connected to the internet, only the two S3 Buckets
 
 ### Generic Build
 
 * A virtual router using AWS VPC
 * 1 subnet containing 3 EC2 VM instances, each running Ubuntu 23.10
-** 1 fileshare server, running Samba.
-*** Two main directories, one for user's phone to upload raw flight logs and videos to, and one for the web directory with processed and organized flight logs and video
-*** 2GB RAM, 1 vCPU for now
-*** Internet-accessible for file upload
-** 1 backend server running PotDroneFlightParser-DNXS to process and organize flight logs and videos
-*** 4GB RAM, 2 vCPUs for now
-** 1 frontend server running Apache with Leaflet and Leaflet-KML
-*** 2GB RAM, 1 vCPU for now
-*** Internet accessible for HTML viewing
+  * 1 fileshare server, running Samba.
+    * Two main directories, one for user's phone to upload raw flight logs and videos to, and one for the web directory with processed and organized flight logs and video
+    * 2GB RAM, 1 vCPU for now
+    * Internet-accessible for file upload
+  * 1 backend server running PotDroneFlightParser-DNXS to process and organize flight logs and videos
+    * 4GB RAM, 2 vCPUs for now
+  * 1 frontend server running Apache with Leaflet and Leaflet-KML
+    * 2GB RAM, 1 vCPU for now
+    * Internet accessible for HTML viewing
 
 ## Automatic upload system
 
 ### Flight Logs
 
-Potensic Drones are controlled using the proprietary PotensicPro app on Android and iPhone. This app saves the raw flight logs to a directory on the phone. Since I do not currently own an iOS device for testing, implementation will be limited to Android for the time being. GoodSync is a free multi-platform application for synchronizing local directories with cloud directories, and is compatible with Android, AWS S3, and Samba. GoodSync must be installed on the user's device and configured to syncrhronize the Android directory ```/Android/data/com.potensic.pro/files``` with the cloud log storage (AWS S3 Bucket or Samba share). It should also be configured to wait until the phone is connected to Wi-Fi, so as not to waste mobile data.
+Potensic Drones are controlled using the proprietary PotensicPro app on Android and iPhone. This app saves the raw flight logs to a directory on the phone. Since I do not currently own an iOS device for testing, implementation will be limited to Android for the time being. GoodSync is a free multi-platform application for synchronizing local directories with cloud directories, and is compatible with Android, AWS S3, and Samba. GoodSync must be installed on the user's device and configured to synchronize the Android directory ```/Android/data/com.potensic.pro/files``` with the cloud log storage (AWS S3 Bucket or Samba share). It should also be configured to wait until the phone is connected to Wi-Fi, so as not to waste mobile data.
 
 ### Video Footage
 
@@ -41,7 +41,7 @@ Similarly, the PotensicPro app stores flight video recordings at ```/Android/dat
 
 ## PotDroneFlightParser-DNXS Processing Backend
 
-The more powerful, non-public facing Ubuntu 23.10 VM will run a modified version of Koen Aerts' open-source Python application PotDroneFlightParser Flight Log Viewer. Python version 3.11 must be installed because it is the only version compatible. PotDroneFlightParser is intended to be run as a standalone desktop or mobile application for viewing Potensic Atom flight logs. Koen Aerts reverse-engineered the proprietary encoding for Potensic Atom ```.bin``` log files and created algorithms to convert them into standardized, relatively human-readable Keyhole Markup Language (.kml) files. KML files logically consist of a series of symbols of lines and symbols corresponding to geographic coordinates. PotDroneFlightParser will be modified to function as an automated backend server utility instead of a desktop application. I am more comfortable working with Python than any other programming language, which reduces the difficulty level for this aspect. The modified version will be called PotDroneFlightParse-DNXS.
+The more powerful, non-public facing Ubuntu 23.10 VM will run a modified version of Koen Aerts' open-source Python application PotDroneFlightParser Flight Log Viewer. Python version 3.11 must be installed because it is the only version compatible. PotDroneFlightParser is intended to be run as a standalone desktop or mobile application for viewing Potensic Atom flight logs. Aerts reverse-engineered the proprietary encoding for Potensic Atom ```.bin``` log files and created algorithms to convert them into standardized, relatively human-readable Keyhole Markup Language (.kml) files. KML files logically consist of a series of symbols of lines and symbols corresponding to geographic coordinates. PotDroneFlightParser will be modified to function as an automated backend server utility instead of a desktop application. I am more comfortable working with Python than any other programming language, which reduces the difficulty level for this aspect. The modified version will be called PotDroneFlightParse-DNXS.
 
 ### Automatic Workflow
 
@@ -102,7 +102,7 @@ Because Dronenex.us handles personally identifiable information such as location
 
 For the "AWS-Managed" build, this will be implemented with Amazon CloudFront, the AWS contend delivery network. Putting the website in a CloudFront deployment allows the addition of a serverless function between CloudFront and the website called a Lambda function. Using this, it is possible to implement some Node.js code to require the user to enter a hardcoded username and password to gain access to the site. In this environment, CloudFront handles SSL/TLS encryption automatically.
 
-For the "Generic" build, this will be implemented differently. Apache 
+For the "Generic" build, this will be implemented differently. Apache has a module called ```auth_basic``` which will be configured to require users to authenticate by logging in before accessing the site. The username and password will be hardcoded in the ```.htpasswd``` file. Then the ```000-default.conf```` file will then be edited to restrict the entire site directory to the hardcoded user. To encrypt web traffic in-transit, the ```mod_ssl``` module will be edited to use a public SSL/TLS certificate obtained from Let's Encrypt.
 
 ## Domain Name
 
@@ -119,14 +119,26 @@ The intial "Version 1.0" build of Dronenex.us has the following goals:
   * splits the day's .kml file into a separate file for each flight 
   * places each in a separate folder of the web server directory on the cloud storage 
     * alongside the video file, matched by timestamp.
-* The web server hosts the website out of the cloud storage
-
+* The web server hosts the website out of the cloud storage'
+  * Accessible via custom domain
+  * Authentication with username and password
+  * Page with sequential list of all drone flights
+  * Clicking flight pulls up interactive map page which contains
+    * Page has interactive map of drone flight
+      * Using JavaScript, Leaflet, OpenStreetMap, and Leaflet-KML
+    * Statistics about flight such as max altitude, top speed, distance traveled, etc
+    * Video playback of flight, if video was taken
+    * Option to download KML file or video file (if available)
+  * "Laws and Safety" page
 
 Version 1.0 Limitations:
 * Drone compatibility limited to Potensic Atom model
-** At the time I started this project, this was the only drone I owned
+  * At the time I started this project, this was the only drone I owned
 * Phone compatibility limited to Android
-** I do not have an iOS device for testing
+  * I do not have an iOS device for testing
+* Video recordings limited to 720p and 30FPS
+  * Limitation of Potensic drone hardware, probably no way to circumvent
+* Official documentation limited to AWS  deployment
 
 ## Stretch Goals
 
@@ -135,4 +147,14 @@ If time allows, these are some optional features I would like to implement:
 * Support for uploading from iOS devices
 * Official build information for other cloud platforms (Google Cloud, Azure, self-hosted home server)
 * Weather data on flight page for flight's date, time, and location including wind, temperature, and humidity
-** Maybe possible using OpenWeatherMap API
+  * Maybe possible using OpenWeatherMap API
+
+## Works Cited:
+
+https://www.digitalocean.com/community/tutorials/how-to-set-up-password-authentication-with-apache-on-ubuntu-14-04
+
+https://stackoverflow.com/questions/55874983/basic-user-authentication-for-static-site-using-aws-s3-bucket
+
+https://httpd.apache.org/docs/2.4/ssl/ssl_howto.html
+
+https://pramodshehan.medium.com/ssl-enabled-with-apache-and-certbot-lets-encrypt-3fda4ef92bbc
