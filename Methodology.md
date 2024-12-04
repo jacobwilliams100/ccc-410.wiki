@@ -78,7 +78,7 @@ For the "AWS-Managed" build, this will be achieved using a static web page hoste
 
 # Javascript, Leaflet, Leaflet-KML, and OpenStreetMap
 
-The client-side processing will be handled using Javascript, which allows scripts to be processed on the client's device.
+The client-side processing will be handled using Javascript, which allows scripts to be processed on the client's device. Nothing needs to be added to the web directory to make it function on its own.
 
 The web directory must contain Volodymyr Agafonkin's open-source **Leaflet** library in its root directory. Leaflet is an easy way to build interactive maps, which 
 
