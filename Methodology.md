@@ -25,7 +25,7 @@ The plan is not to offer Dronenex.us as a paid or free service to users, but rat
 * Physical android phone running PotensicPro and GoodSync
 * 1 virtual router using AWS VPC
 * 1 subnet containing 3 EC2 VM instances, each running Ubuntu 23.10
-  * 1 fileshare server, running Samba.
+  * 1 fileshare server, running SMB.
     * Two main directories, one for user's phone to upload raw flight logs and videos to, and one for the web directory with processed and organized flight logs and video
     * 2GB RAM, 1 vCPU, 30GB local storage for now
     * Internet-accessible for file upload
@@ -39,7 +39,7 @@ The plan is not to offer Dronenex.us as a paid or free service to users, but rat
 
 ### Flight Logs
 
-Potensic Drones are controlled using the proprietary PotensicPro app on Android and iPhone. This app saves the raw flight logs to a directory on the phone. Since I do not currently own an iOS device for testing, implementation will be limited to Android for the time being. GoodSync is a free multi-platform application for synchronizing local directories with cloud directories, and is compatible with Android, AWS S3, and Samba. GoodSync must be installed on the user's device and configured to synchronize the Android directory ```/Android/data/com.potensic.pro/files``` with the cloud log storage (AWS S3 Bucket or Samba share). It should also be configured to wait until the phone is connected to Wi-Fi, to avoid wasting mobile data.
+Potensic Drones are controlled using the proprietary PotensicPro app on Android and iPhone. This app saves the raw flight logs to a directory on the phone. Since I do not currently own an iOS device for testing, implementation will be limited to Android for the time being. GoodSync is a free multi-platform application for synchronizing local directories with cloud directories, and is compatible with Android, AWS S3, and SMB. GoodSync must be installed on the user's device and configured to synchronize the Android directory ```/Android/data/com.potensic.pro/files``` with the cloud log storage (AWS S3 Bucket or SMB share). It should also be configured to wait until the phone is connected to Wi-Fi, to avoid wasting mobile data.
 
 ### Video Footage
 
@@ -51,7 +51,7 @@ The more powerful, non-public-facing Ubuntu 23.10 VM will run a modified version
 
 ### Automatic Workflow
 
-PotDroneFlightParser-DNXS must be able to automatically detect when new flight logs have been uploaded from the user's phone to the storage (S3 Bucket or Samba), then begin the process of converting the logs into KML files. Normally, the user needs to do this manually using the graphical user interface, but this needs to be automated to function without any user interaction. Upon encountering new ```.bin``` files, PotDroneFlightParser-DNXS must open it, export to KML, then close it, and wait for the next log to come in.
+PotDroneFlightParser-DNXS must be able to automatically detect when new flight logs have been uploaded from the user's phone to the storage (S3 Bucket or SMB), then begin the process of converting the logs into KML files. Normally, the user needs to do this manually using the graphical user interface, but this needs to be automated to function without any user interaction. Upon encountering new ```.bin``` files, PotDroneFlightParser-DNXS must open it, export to KML, then close it, and wait for the next log to come in.
 
 ### KML Manipulation
 
