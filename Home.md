@@ -14,6 +14,8 @@
 
 ### [Topic 3: Cloud‐Based Flight Log for Ultralight Drones](https://github.com/jacobwilliams100/ccc-410/wiki/Topic-3-Cloud%E2%80%90Based-Flight-Log-for-Ultralight-Drones)
 
+### [Methodology](https://github.com/jacobwilliams100/ccc-410/wiki/Methodology)
+
 ### [Literature Review 2: Review of Prior Work on Cloud-Based Drone Data Logging](https://github.com/jacobwilliams100/ccc-410/wiki/Literature-Review-2)
 
 ### [Methodology Draft 2: Methods for Implementing Cloud-Based Flight Logging for Ultralight Hobbyist Drones](https://github.com/jacobwilliams100/ccc-410/wiki/Methodology-Draft-(2))
