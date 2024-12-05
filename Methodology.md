@@ -156,11 +156,22 @@ If time allows, these are some optional features I would like to implement:
   * Maybe possible using OpenWeatherMap API
 
 ## Works Cited:
+Adorjan, M. (2016, October 9). AWS Routing 101. Medium. https://medium.com/@mda590/aws-routing-101-67879d23014d 
 
-https://www.digitalocean.com/community/tutorials/how-to-set-up-password-authentication-with-apache-on-ubuntu-14-04
+Agafonkin, V. (n.d.). GitHub: Leaflet. GitHub. https://github.com/Leaflet/Leaflet 
 
-https://stackoverflow.com/questions/55874983/basic-user-authentication-for-static-site-using-aws-s3-bucket
+The Apache Software Foundation. (2024). SSL/TLS Strong Encryption: How-to. Apache HTTP Server Project. https://httpd.apache.org/docs/2.4/ssl/ssl_howto.html 
 
-https://httpd.apache.org/docs/2.4/ssl/ssl_howto.html
+Beswick, J. (2020, September 14). Uploading to Amazon S3 Directly from a Web or Mobile Application. AWS compute blog. https://aws.amazon.com/blogs/compute/uploading-to-amazon-s3-directly-from-a-web-or-mobile-application/ 
 
-https://pramodshehan.medium.com/ssl-enabled-with-apache-and-certbot-lets-encrypt-3fda4ef92bbc
+Boucheron, B. (2017, July 19). An Introduction to Let’s Encrypt. DigitalOcean. https://www.digitalocean.com/community/tutorials/an-introduction-to-let-s-encrypt 
+
+Ellingwood, J. (2015, August 10). How to Set Up Password Authentication with Apache on ubuntu 14.04. DigitalOcean. https://www.digitalocean.com/community/tutorials/how-to-set-up-password-authentication-with-apache-on-ubuntu-14-04 
+
+hephalump. (2019, April 27). Basic User Authentication for Static Site Using AWS & S3 bucket. Stack Overflow. https://stackoverflow.com/questions/55874983/basic-user-authentication-for-static-site-using-aws-s3-bucket 
+
+Koen-Aerts. (n.d.). GitHub: potdroneflightparser. GitHub. https://github.com/koen-aerts/potdroneflightparser 
+
+Shehan, P. (2022, October 5). SSL Enabled with Apache and Certbot (Let’s encrypt). Medium. https://pramodshehan.medium.com/ssl-enabled-with-apache-and-certbot-lets-encrypt-3fda4ef92bbc 
+
+Windycom. (n.d.). GitHub - Leaflet-KML. GitHub. https://github.com/windycom/leaflet-kml 
