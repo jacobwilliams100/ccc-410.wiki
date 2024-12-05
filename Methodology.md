@@ -6,7 +6,7 @@ I have chosen Amazon Web Services (AWS) as the public cloud platform for this pr
 
 The plan is not to offer Dronenex.us as a paid or free service to users, but rather to release a set of software and documentation to allow users to create their own personal instance of Dronenex.us using AWS or another platform.
 
-### AWS-Managed build
+### "AWS-Managed" build
 
 * Physical android phone running PotensicPro and GoodSync
 * 2 AWS S3 Buckets
@@ -18,7 +18,9 @@ The plan is not to offer Dronenex.us as a paid or free service to users, but rat
   * 4GB RAM, 2 vCPUs, 30GB local storage for now
   * Not connected to the internet, only the two S3 Buckets
 
-### Generic Build
+![aws drawio](https://github.com/user-attachments/assets/10d3a3b8-30c1-4b5b-bdee-58dffd6c0bc7)
+
+### "Generic" Build
 
 * Physical android phone running PotensicPro and GoodSync
 * 1 virtual router using AWS VPC
