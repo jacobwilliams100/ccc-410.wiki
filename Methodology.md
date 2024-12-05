@@ -1,4 +1,4 @@
-# Methods for Implementing Cloud-Based Flight Logging for Ultralight Hobbyist Drones
+# Methods for Implementing Cloud-Based Flight Record Logging for Ultralight Hobbyist Drones
 
 ## Dual Infrastructure
 
