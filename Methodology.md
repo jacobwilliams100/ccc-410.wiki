@@ -18,7 +18,7 @@ The plan is not to offer Dronenex.us as a paid or free service to users, but rat
   * 4GB RAM, 2 vCPUs, 30GB local storage for now
   * Not connected to the internet, only the two S3 Buckets
 
-![aws drawio](https://github.com/user-attachments/assets/10d3a3b8-30c1-4b5b-bdee-58dffd6c0bc7)
+![aws drawio(1)](https://github.com/user-attachments/assets/0abb3017-4d3e-439f-b941-d90f40622a87)
 
 ### "Generic" Build
 
@@ -34,6 +34,8 @@ The plan is not to offer Dronenex.us as a paid or free service to users, but rat
   * 1 frontend server running Apache with Leaflet and Leaflet-KML
     * 2GB RAM, 1 vCPU, 30GB local storage for now
     * Internet accessible for HTML viewing
+
+![generik drawio](https://github.com/user-attachments/assets/37774c3c-1731-420b-92bb-b538032efc75)
 
 ## Automatic upload system
 
