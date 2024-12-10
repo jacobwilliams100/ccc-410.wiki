@@ -114,7 +114,7 @@ For the "Generic" build, this will be implemented differently. Apache has a modu
 
 ## Domain Name
 
-Lastly, there are plans to purchase a web domain to improve the convenience and legitimacy of this project. This part is not necessary for the application to function, but it is the team wants to implement out of personal interest. Vendors such as GoDaddy and AWS Route 53 lease domain at affordable prices. The team will have the registrar to configure their DNS service to associate the domain name with the Apache webserver's public IPV4 service (in the case of the "Generic" build) or my CloudFront distribution URL (in the case of the "AWS-Managed" build). That way, the site may be accessed by simply typing the domain name in any web browser.
+Lastly, there are plans to purchase a web domain to improve the convenience and legitimacy of this project. This part is not necessary for the application to function, but it is the team wants to implement out of personal interest. Vendors such as GoDaddy and AWS Route 53 lease domain at affordable prices. The team will have the registrar to configure their DNS service to associate the domain name with the Apache webserver's public IPV4 service (in the case of the "Generic" build) or the CloudFront distribution URL (in the case of the "AWS-Managed" build). That way, the site may be accessed by simply typing the domain name in any web browser.
 
 ## Summary
 
