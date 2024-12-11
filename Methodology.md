@@ -110,7 +110,7 @@ Because Dronenex.us handles personally identifiable information such as location
 
 For the "AWS-Managed" build, this will be implemented with Amazon CloudFront, the AWS contend delivery network. Putting the website in a CloudFront deployment allows the addition of a serverless function between CloudFront and the website called a Lambda function. Using this, it is possible to implement some Node.js code to require the user to enter a hardcoded username and password to gain access to the site. In this environment, CloudFront handles SSL/TLS encryption automatically.
 
-For the "Generic" build, this will be implemented differently. Apache has a module called ```auth_basic``` which will be configured to require users to authenticate by logging in before accessing the site. The username and password will be hardcoded in the ```.htpasswd``` file. Then the ```000-default.conf```` file will then be edited to restrict the entire site directory to the hardcoded user. To encrypt web traffic in-transit, the ```mod_ssl``` module will be edited to use a public SSL/TLS certificate obtained from Let's Encrypt.
+For the "Generic" build, this will be implemented differently. Apache has a module called ```auth_basic``` which will be configured to require users to authenticate by logging in before accessing the site. The username and password will be hardcoded in the ```.htpasswd``` file. Then the ```000-default.conf``` file will then be edited to restrict the entire site directory to the hardcoded user. To encrypt web traffic in-transit, the ```mod_ssl``` module will be edited to use a public SSL/TLS certificate obtained from Let's Encrypt.
 
 ## Domain Name
 
