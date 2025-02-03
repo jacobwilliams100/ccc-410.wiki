@@ -66,3 +66,25 @@ And if we click on the links, we get to the new map.html, and it automatically f
 
 ![image](https://github.com/user-attachments/assets/41162ce2-83ce-48b7-8e78-9fc15c616079)
 
+## Interactive site
+
+If you want to see the site for yourself, you should be able to visit it, as long as you are on the Champlain College network, at:
+
+http://192.168.199.130:3000
+
+## Implications for Continued Development
+
+The necessity of node.js will probably make it more difficult to implement Dronenex.us as an AWS static webpage. Based on my research, it will still be possible, using AWS Lambda functions, a way of running small scripts in AWS without conventional servers. I also need to be more mindful about accidentally deleting flight logs when I update the drone's firmware. It also means I need to do some more flights soon to collect more logs for testing.
+
+### Next things to work on
+
+* Further improving aesthetic appearance of html site
+
+* Automating potdroneflightparser log conversion (working on this but not much to show yet)
+
+* Getting html site to work as an AWS static webpage by porting javacript code over to Lambda
+
+* Collect more flight logs
+
+* Implementing video playback
+
