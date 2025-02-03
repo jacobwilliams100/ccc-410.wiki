@@ -20,7 +20,7 @@ This required the creation of a new index file with the following requirements:
 
 * Good aesthetic design
 
-With some help from AI, I wrote a functioning version of the index page, [index.html](placeholder)
+With some help from AI, I wrote a functioning version of the index page, [index.html](https://github.com/jacobwilliams100/ccc-410/blob/main/index.html)
 
 ## map.html
 
@@ -30,11 +30,11 @@ This will be based on the interactive map I created in [Progress Report 3](https
 
 * It must automatically focus on the general area of the KML file's markings (flight location, in practice) instead of a hardcoded set of coordinates
 
-With some help from AI, I modified the original index.html, creating [map.html](placeholder), which achieves these goals
+With some help from AI, I modified the original index.html, creating [map.html](https://github.com/jacobwilliams100/ccc-410/blob/main/map.html), which achieves these goals
 
 ## server.js
 
-We also must create a backend script to handle the dynamic requests, and designate how HTML can interact with directories. This is [server.js](placeholder)
+We also must create a backend script to handle the dynamic requests, and designate how HTML can interact with directories. This is [server.js](https://github.com/jacobwilliams100/ccc-410/blob/main/server.js)
 
 ## Testing
 
