@@ -48,9 +48,21 @@ It populates a list of links with every kml file in the directory
 
 ![image](https://github.com/user-attachments/assets/d7e74d72-9baa-48b3-a65c-a9a209096d7d)
 
-Dynamic uploads:
-
 ### Problem: Lack of flight logs for testing
 
-Unfortunately, the day I was putting this together, my drone had a firmware update. Unbeknownst to me, updating the drone firmware clears the logs from the drone, deleting the flight records I had recorded over the recent weeks. This is not a massive problem, but it wasn't viable for me to run out and do additional flights just to have testing data. So for this proof of concept, I decided to generate some KML files artificially using Google Maps, which would allow me to test whether this part was working properly.
+Unfortunately, the day I was putting this together, my drone had a firmware update. Unbeknownst to me, updating the drone firmware clears the logs from the drone, deleting the flight records I had recorded over the recent weeks. This is not a massive problem, but it wasn't viable for me to run out and do additional flights just to have testing data. So for this proof of concept, I decided to generate some KML files artificially using Google Maps, which would allow me to test whether this part was working properly. However, this is something I should take note of when I am implementing 
+
+![image](https://github.com/user-attachments/assets/363d184e-eb68-474d-a17c-02bb040c1c16)
+
+![image](https://github.com/user-attachments/assets/a52ff419-824b-4de7-a4c9-7c3104dfcc63)
+
+If we reload index.html, we can see the new .kml file has appeared on the list!
+
+![image](https://github.com/user-attachments/assets/963e5bb7-7620-4c52-bd15-4582ae8e773f)
+
+And if we click on the links, we get to the new map.html, and it automatically focuses on the area of the map markings (in real-world practice, the flight path!)
+
+![image](https://github.com/user-attachments/assets/57ce631e-14b9-4cc9-a5ab-76102ce7cd9e)
+
+![image](https://github.com/user-attachments/assets/41162ce2-83ce-48b7-8e78-9fc15c616079)
 
