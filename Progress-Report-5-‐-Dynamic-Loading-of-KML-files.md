@@ -1,0 +1,49 @@
+# Progress Report 5 - Dynamic Loading of KML files
+
+This step, I completed much of the work for the HTML/JS front end. The purpose of this element is to present the user with a list of flights that updates dynamically as more .kml files are uploaded to the web directory. Clicking on an element in the list will open the flight in the interactive map I created in [Progress Report 3](https://github.com/jacobwilliams100/ccc-410/wiki/Progress-Report-3). 
+
+Through my research, I realized that native JavaScript on its own would not provide the functionality to interact with the web directory in a dynamic way. I had some experience with node.js, a server-side JavaScript runtime environment from a web development class I took at George Mason University, so I chose to use that to allow the flight list to be updated dynamically. It can do this because it has a file system module to allow it to read directories (on the fly) and serve files from those directories. I also decided to use the express.js web framework to make it easier to handle HTTP requests.
+
+Both of them required installation on the test environment
+
+![image](https://github.com/user-attachments/assets/f1279517-2a11-4978-8dc0-673042a197df)
+
+## index.html
+
+This required the creation of a new index file with the following requirements:
+
+* Landing page for the application
+
+* Fetches list of KML files from the web directory
+
+* Each KML file creates a link which will pass the selected KML file via URL query to the map.html (the old index.html we created before)
+
+* Good aesthetic design
+
+With some help from AI, I wrote a functioning version of the index page, [index.html](placeholder)
+
+## map.html
+
+This will be based on the interactive map I created in [Progress Report 3](https://github.com/jacobwilliams100/ccc-410/wiki/Progress-Report-3). The difference is:
+
+* It must dynamically load the KML file based on the link the user clicked on (intead of a hardcoded file)
+
+* It must automatically focus on the general area of the KML file's markings (flight location, in practice) instead of a hardcoded set of coordinates
+
+With some help from AI, I modified the original index.html, creating [map.html](placeholder), which achieves these goals
+
+## server.js
+
+We also must create a backend script to handle the dynamic requests, and designate how HTML can interact with directories. This is [server.js](placeholder)
+
+## Testing
+
+Starting up the server
+
+![image](https://github.com/user-attachments/assets/508452b6-aca1-4700-ab7f-8341bca0c279)
+
+It populates a list of links with every kml file in the directory
+
+![image](https://github.com/user-attachments/assets/c0e2e62f-6ecc-4361-be30-fc1ac942b1e4)
+
+![image](https://github.com/user-attachments/assets/d7e74d72-9baa-48b3-a65c-a9a209096d7d)
