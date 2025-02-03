@@ -47,3 +47,10 @@ It populates a list of links with every kml file in the directory
 ![image](https://github.com/user-attachments/assets/c0e2e62f-6ecc-4361-be30-fc1ac942b1e4)
 
 ![image](https://github.com/user-attachments/assets/d7e74d72-9baa-48b3-a65c-a9a209096d7d)
+
+Dynamic uploads:
+
+### Problem: Lack of flight logs for testing
+
+Unfortunately, the day I was putting this together, my drone had a firmware update. Unbeknownst to me, updating the drone firmware clears the logs from the drone, deleting the flight records I had recorded over the recent weeks. This is not a massive problem, but it wasn't viable for me to run out and do additional flights just to have testing data. So for this proof of concept, I decided to generate some KML files artificially using Google Maps, which would allow me to test whether this part was working properly.
+
