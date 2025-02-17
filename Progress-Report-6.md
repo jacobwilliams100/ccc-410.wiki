@@ -48,7 +48,7 @@ However, these programs from the source code are not necessary:
 
 With some help from my friends, and AI programming tools, I created a new program, **dronenex.py** to replace main.py for use in Dronenx.us, viewable [here in this repository](https://github.com/jacobwilliams100/ccc-410/blob/main/potdroneflightparser-DNXS/src/dronenex.py)
 
-## headless_common.py
+### headless_common.py
 
 The **common.py** dependency for PotDroneFlightParser handles the logic for converting units from the logs to standard metric/imperial units of measurement. It includes some parts that have to do with settings meant to be changed in a graphical user interface, so I simply created a new version, **headless_common.py** which hardcodes some of these settings and simplifies its functionality. It is viewable [here](https://github.com/jacobwilliams100/ccc-410/blob/main/potdroneflightparser-DNXS/src/headless_common.py)
 
