@@ -24,7 +24,36 @@ I explained this issue to one of my friends (who is a skilled developer) who sym
 
 ## Modifications to PotDroneFlightParser
 
+### Automatic Detection of New Files
 
+From here, I needed to figure out how to convert PotDroneFlightParser from manual loading of .ZIP log files (using a file selecter with input from user) to automatic loading whenever a new .ZIP log is moved to the /home/jake/uploads/ directory. This automatic detection of new files is not included in the stock version of PotDroneFlightParser, so I needed to figure out a way to implement this.
 
+### Watchdog Library
 
- 
+To accomplish this, I decided to use **Watchdog** Python library instead of making a solution from scratch. It is a Python library that monitors file system events on the fly. It can help the program detect when new files have been added to the /home/jake/uploads/ directory so that it knows their names so they can be processed. Without this, we would have to manually implement polling and tracking for which files have already been accounted for.
+
+### dronenex.py
+
+In normal operation of PotDroneFlightParser, the user runs **main.py** to start the program. This is a fully-featured, multi-platform GUI program with an extensive feature set. In other words, there are a lot of features that are not relevant to the goals of Dronenex.us that can be stripped out. main.py references several other programs in the source code directory, some of which are necessary this application. These are the other necessary programs in the source code:
+
+* parser.py (Includes the specialized logic for parsing the proprietary Potensic binary flight log data (GPS coordinates, speed, battery, etc) into more readable data)
+* exports.py (Includes the logic for formatting the processed flight log data into a .kml file)
+* common.py (Includes logic for converting units from the logs to standard metric units)
+* db.py (Includes SQLite database functionality for temporarily storing log data before conversion to KML)
+* enums.py (Includes handling for drone states from the log, like motor state, drone operational state, flight mode, etc)
+
+However, these programs from the source code are not necessary:
+
+* widgets.py (Only necessary for gauges, clocks, etc for the GUI portion of this program that is unused for this application)
+
+With some help from my friends, and AI programming tools, I created a new program, **dronenex.py** to replace main.py for use in Dronenx.us, viewable [here in this repository](https://github.com/jacobwilliams100/ccc-410/blob/main/potdroneflightparser-DNXS/src/dronenex.py)
+
+## headless_common.py
+
+The **common.py** dependency for PotDroneFlightParser handles the logic for converting units from the logs to standard metric/imperial units of measurement. It includes some parts that have to do with settings meant to be changed in a graphical user interface, so I simply created a new version, **headless_common.py** which hardcodes 
+
+Because the dependency **common.py** 
+
+# State of the Project
+
+Overall, progress is slow at the moment, and there is still a lot of work to be done.  
