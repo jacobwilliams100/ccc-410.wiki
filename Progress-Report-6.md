@@ -90,6 +90,6 @@ The next things I want to work on:
 
 * Develop the mobile upload package (GoodSync)
 * Implement the logic for splitting each flight log into a separate file for each flight
-** By default, Potensic logs are recorded by day, with each log containing all flights from the day.
+ * By default, Potensic logs are recorded by day, with each log containing all flights from the day.
 * Implement handling for video files
-** Matching videos to KML files based on timestamps
+ * Matching videos to KML files based on timestamps
