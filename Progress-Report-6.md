@@ -76,6 +76,20 @@ If I navigate to the web index, I can see that a new entry for this new log has 
 
 Clicking on it shows the flight on the map, which I implmented in [Progress Report 5](https://github.com/jacobwilliams100/ccc-410/wiki/Progress-Report-5)
 
+![image](https://github.com/user-attachments/assets/dfb3622e-b959-421f-b8c4-234449b86e2b)
+
+So I have finally established a rudimentary workflow to build everything around.
+
 # State of the Project
 
-Overall, progress is slow at the moment, and there is still a lot of work to be done.  
+Overall, progress is slow at the moment, and there is still a lot of work to be done. I am not a skilled programmer, and I knew this part would be difficult and take a long time. One of my motivations for this is to learn more about software development, in Python specifically. However, the other parts of this program involve subjects I am much more familiar with (HTML/JS, Amazon Web Services) so I am certain that development will accelerate after I finish the Python back end processing software.
+
+## Next Steps
+
+The next things I want to work on:
+
+* Develop the mobile upload package (GoodSync)
+* Implement the logic for splitting each flight log into a separate file for each flight
+** By default, Potensic logs are recorded by day, with each log containing all flights from the day.
+* Implement handling for video files
+** Matching videos to KML files based on timestamps
