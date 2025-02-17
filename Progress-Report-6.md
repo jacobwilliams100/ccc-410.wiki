@@ -50,9 +50,31 @@ With some help from my friends, and AI programming tools, I created a new progra
 
 ## headless_common.py
 
-The **common.py** dependency for PotDroneFlightParser handles the logic for converting units from the logs to standard metric/imperial units of measurement. It includes some parts that have to do with settings meant to be changed in a graphical user interface, so I simply created a new version, **headless_common.py** which hardcodes 
+The **common.py** dependency for PotDroneFlightParser handles the logic for converting units from the logs to standard metric/imperial units of measurement. It includes some parts that have to do with settings meant to be changed in a graphical user interface, so I simply created a new version, **headless_common.py** which hardcodes some of these settings and simplifies its functionality. It is viewable [here](https://github.com/jacobwilliams100/ccc-410/blob/main/potdroneflightparser-DNXS/src/headless_common.py)
 
-Because the dependency **common.py** 
+## Testing
+
+Now that I have functioning versions of both the frontend and backend, I can do some workflow testing in my development environment. For now, I will set the export directly to ```/home/jake/kml-viewer/public``` which is the directory that my HTML/JS frontend serves files from.
+
+I start up **dronenex.py** and **server.js**
+
+![image](https://github.com/user-attachments/assets/db58c4c3-6de8-4c6c-a45a-610765d94b35)
+
+![image](https://github.com/user-attachments/assets/4f248a80-342b-46db-a914-7107e68aab0e)
+
+Then, to simulate a file upload from a mobile device, I move a Zipped Potensic Atom log into the ```/home/jake/uploads``` directory
+
+![image](https://github.com/user-attachments/assets/bca73855-c286-4703-b9f4-bd62ca1d0880)
+
+dronenex.py notices the new log, unzips it, loads it, and exports it as a kml in the ```/home/jake/kml-viewer/public``` directory
+
+![image](https://github.com/user-attachments/assets/d76e5cd7-f52f-4349-aec1-a384045d4982)
+
+If I navigate to the web index, I can see that a new entry for this new log has been generated
+
+![image](https://github.com/user-attachments/assets/e9dfd202-cfdf-4045-8e74-123bb0014d2d)
+
+Clicking on it shows the flight on the map, which I implmented in [Progress Report 5](https://github.com/jacobwilliams100/ccc-410/wiki/Progress-Report-5)
 
 # State of the Project
 
