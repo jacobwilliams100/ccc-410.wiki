@@ -4,13 +4,15 @@ It has been a while since I recorded a progress report, and I have implemented m
 
 ## New index.html
 
-Index.html has been completely visually redesigned to look more professional, aesthetically-pleasing, and more compatible with mobile devices.
+Index.html has been completely visually redesigned to look more professional, aesthetically-pleasing, and more compatible with mobile devices. I chose this design because it looks futuristic and the grid background looks like a blank map. This page also no longer shows the KML file names directly, but instead interprets the filenames into an extended date and time format. I have also implemented links to the "About" and "Safety" pages, which will include information about the project and flying drones safetly, but I have not implemented them yet. There is also space for a logo, which my friend is designing for me.
 
 ![image](https://github.com/user-attachments/assets/137bab0f-3e2a-4d66-aaa2-f836445fb6b1)
 
 ## Log Splitting
 
 ![image](https://github.com/user-attachments/assets/77a4170f-f696-4263-a37d-1418c2479b1d)
+
+This was the single most difficult part of the project. 
 
 ## Improvements to map.html
 
