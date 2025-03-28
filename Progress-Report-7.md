@@ -12,7 +12,7 @@ Index.html has been completely visually redesigned to look more professional, ae
 
 ![image](https://github.com/user-attachments/assets/77a4170f-f696-4263-a37d-1418c2479b1d)
 
-This was the single most difficult part of the project. 
+This was the single most difficult part of the project. I had to make significant modifications to dronenex.py and exports.py to get it to recognize the starts and ends of flights in the unified log files so that it could split them into a new KML file for each flight. This took a lot of trial and error, help from friends and AI, and many failed revisions. Early versions would show the drone traveling dozens of miles because they were not delimiting the flights properly. Eventually, I figured it out, and it now generates a separate, properly-delimited KML file for each flight of a log. The KML names consist of a timestamp, showing the date, hour, minute, and second the flight concluded. This allows index.html to convert these names into human-readable hypertext links for the list of logs.
 
 ## Improvements to map.html
 
