@@ -24,7 +24,9 @@ Massive improvements were also made to map.html. It properly displays the split 
 
 ![image](https://github.com/user-attachments/assets/867aa6c9-1ca9-4837-9685-818e3490cc34)
 
-I also started workong on 
+### Flight Information
+
+I also implemented a "Flight Information" section in map.html. Currently, it shows the date and time of the flight (extracted from the KML filename), duration, distance, max altitude, and max speed. Duration was easy because these were included in the KML logs already (the drone records a timestamp and set of coordinates multiple times per second, so it can just subtract the last timestamp from the first one). Distance was a bit more difficult because it needs to add up the combined distance of all subsequent map points, but I figured that out as well. Altitude was realatively easy, but I needed to modify exports.py to extract this data from the SQLite processing database and include it in the KML files. The process for implementing max speed was similar to this. However, I am not confident that the max speed is correct because the max speed for several flights exceeds the Potensic Atom drone's advertised max speed of 15 meters per second (or 54 kilometers per hour). This may have to do with the onboard GPS not being 100% accurate, but this is something that I will be looking into.
 
 ![image](https://github.com/user-attachments/assets/c213d698-d950-4ae7-a87a-a6660a226fe3)
 
@@ -33,6 +35,10 @@ I also started workong on
 After reducing the number of icons and adding proper assets for the few remaining icons, map.html performs much better, with flawless performance on every device I tested. My prediction ended up being correct; the excessive number of icons (without assets) overloaded the map and was causing poor performance in the old version.
 
 ### Icons
+
+I used Dall-E AI to generate icon assets to represent takeoff and landing on the map. I am happy with them so far, but I think I will make them a bit larger.
+
+![image](https://github.com/user-attachments/assets/4c48e008-1581-491c-8a53-a1fbe2dba8f1)
 
 ## State of the Project
 
