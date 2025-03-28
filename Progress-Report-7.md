@@ -16,11 +16,21 @@ This was the single most difficult part of the project. I had to make significan
 
 ## Improvements to map.html
 
-![image](https://github.com/user-attachments/assets/c213d698-d950-4ae7-a87a-a6660a226fe3)
+Massive improvements were also made to map.html. It properly displays the split logs from each flight, retaining the red line showing the flight path. Upon loading the page, it centers the flight path on the map, with a reasonable zoom level depending on the geographical bounds of the flight path. Previously, map.html displayed an icon (without a proper asset) for each individual recorded point on the map, which was unnecessary when the line already shows the flight path. I configured it to only display icons for three important points of the flight:
+
+1. The drone's takeoff location
+2. The drone's landing location
+3. The pilot's controller location
 
 ![image](https://github.com/user-attachments/assets/867aa6c9-1ca9-4837-9685-818e3490cc34)
 
+I also started workong on 
+
+![image](https://github.com/user-attachments/assets/c213d698-d950-4ae7-a87a-a6660a226fe3)
+
 ### Performance
+
+After reducing the number of icons and adding proper assets for the few remaining icons, map.html performs much better, with flawless performance on every device I tested. My prediction ended up being correct; the excessive number of icons (without assets) overloaded the map and was causing poor performance in the old version.
 
 ### Icons
 
