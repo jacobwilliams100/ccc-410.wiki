@@ -1,6 +1,6 @@
 # Progress Report 7 - Finishing the Web Frontend
 
-It has been a while since I recorded a progress report, and I have implemented many changes since the last one. Since the last 
+It has been a while since I recorded a progress report, and I have implemented many changes since the last one. Since the last report, I have essentially finished the Python back-end and web front-end components. They still have some bugs and I still need to implement a few other features, but it is essentially feature-complete and ready to be deployed to the cloud.
 
 ## New index.html
 
