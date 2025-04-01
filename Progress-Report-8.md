@@ -1,0 +1,23 @@
+# Progress Report 8 - Fixing remaining issues with Front-end and Back-end and Deploying to Cloud
+
+## Video Processing
+
+## Unit Conversions
+
+As stated in [Progress Report 7](https://github.com/jacobwilliams100/ccc-410/wiki/Progress-Report-7), I had been dealing with an issue with the web frontend overestimating flight speeds. The max flight speed would show as 80km/h or higher, which is far in excess of the Potensic Atom's advertised max airspeed on 16 meters per second (or 58 km/h). I figured out what was wrong. I was double-converting the data. Because potdroneflightparser was designed to function as a standalone program, it converts the raw airspeed from the logs (in meters per second) and converts it to miles per hour, which I was then converting to kilometers per
+
+### Testing unit conversions
+
+After figuring this out and implementing the fix, I did some test flights where I flew in a straight line and wrote down the airspeed so I could make sure it was processing them correctly.
+
+Video mode (2 meters per second or 13.4 miles per hour)
+
+![image](https://github.com/user-attachments/assets/b907213f-0b41-420c-bf59-ce962743eee7)
+
+Normal mode (10 meters per second or 22.4 miles per hour)
+
+![image](https://github.com/user-attachments/assets/56183869-da46-43fa-92c4-9de8f393a631)
+
+Sport mode (16 meters per second or 35.8 miles per hour)
+
+![image](https://github.com/user-attachments/assets/43b1e8ad-2b5a-4cc7-818e-ab2d409e72c3)
