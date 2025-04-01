@@ -23,3 +23,21 @@ Sport mode (16 meters per second or 35.8 miles per hour)
 ![image](https://github.com/user-attachments/assets/43b1e8ad-2b5a-4cc7-818e-ab2d409e72c3)
 
 In each mode, the max speed recorded during flight closely corresponds to the manufacturer advertised top speed, so I conclude that it is working properly.
+
+### Testing altitude recording
+
+I also decided to verify whether the max altitude metric was being recorded properly. I performed some short flights where I ascended to 100, 200, and 400 feet to ensure the program was processing the logs correctly.
+
+100 ft
+
+![image](https://github.com/user-attachments/assets/808580df-daae-4348-bf71-b0c4e5911eb7)
+
+200 ft
+
+![image](https://github.com/user-attachments/assets/3d99e142-838a-4f3e-9c50-1c4851028c5c)
+
+400 ft
+
+![image](https://github.com/user-attachments/assets/cb839c01-df9b-4e56-b8af-ea5df2853011)
+
+These tests verified that the max altitude metric was being recorded correctly.
