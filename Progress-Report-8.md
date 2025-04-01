@@ -21,3 +21,5 @@ Normal mode (10 meters per second or 22.4 miles per hour)
 Sport mode (16 meters per second or 35.8 miles per hour)
 
 ![image](https://github.com/user-attachments/assets/43b1e8ad-2b5a-4cc7-818e-ab2d409e72c3)
+
+In each mode, the max speed recorded during flight closely corresponds to the manufacturer advertised top speed, so I conclude that it is working properly.
