@@ -4,7 +4,7 @@
 
 ## Unit Conversions
 
-As stated in [Progress Report 7](https://github.com/jacobwilliams100/ccc-410/wiki/Progress-Report-7), I had been dealing with an issue with the web frontend overestimating flight speeds. The max flight speed would show as 80km/h or higher, which is far in excess of the Potensic Atom's advertised max airspeed on 16 meters per second (or 58 km/h). I figured out what was wrong. I was double-converting the data. Because potdroneflightparser was designed to function as a standalone program, it converts the raw airspeed from the logs (in meters per second) and converts it to miles per hour, which I was then converting to kilometers per
+As stated in [Progress Report 7](https://github.com/jacobwilliams100/ccc-410/wiki/Progress-Report-7), I had been dealing with an issue with the web frontend overestimating flight speeds. The max flight speed would show as 80km/h or higher, which is far in excess of the Potensic Atom's advertised max airspeed on 16 meters per second (or 58 km/h). I figured out what was wrong. I was double-converting the data. Because potdroneflightparser was designed to function as a standalone program, it converts the raw airspeed from the logs (in meters per second) and converts it to miles per hour, which I mistakenly believed were kilometers per hour, and converted again, multiplying by 1.6. This resulted in the inflated speed values. To solve this issue, I modified parser.py to not include any unit conversions, instead keeping the raw speed measurement (in meters per second) and handled the unit conversion to mph on the web side, in map.html.
 
 ### Testing unit conversions
 
