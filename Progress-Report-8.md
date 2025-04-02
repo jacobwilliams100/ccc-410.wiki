@@ -46,7 +46,7 @@ With the log processing effectively finished, I decided to move on to the video 
 
 The recording action is independent of takeoff and landing, so it may be impossible to match flights to videos 1:1 if the user does not retrain their usage somewhat. I see no practical way around this, so I have chosen to constrain user behavior somewhat in order to make this issue solvable. For the sake of matching videos to flight logs, I will assume the recording starts near the time of takeoff, and ends near the time of landing. In real-world operation, a video recording may only last for a very small portion of a flight, or a single video may span multiple takeoffs and landings. In the user documentation, the user will be instructed to align their recordings with takeoff and landing as closely as possible.
 
-As long as the videos are recorded with these guidelines, the video files may be matched with flight logs based on video duration (by comparing to flight duration) and creation timestamp (by comparing to landing time). To implement this, I modified dronenex.py to extract metadata from video files that enter the uploads directory, and save it in ```/kml-viewer/public/videos/video-metadata.json``` and then move the video files to the ```/kml-viewer/public/videos/``` directory as well.
+As long as the videos are recorded with these guidelines, the video files may be matched with flight logs based on video duration (by comparing to flight duration) and creation timestamp (by comparing to landing time). To implement this, I modified dronenex.py to extract metadata (using the MoviePy Python library) from video files that enter the uploads directory, and save it in ```/kml-viewer/public/videos/video-metadata.json``` and then move the video files to the ```/kml-viewer/public/videos/``` directory as well.
 
 ![image](https://github.com/user-attachments/assets/5214ce36-90a8-4af9-b8f8-38ff18ea45c8)
 
@@ -58,4 +58,10 @@ This method has correctly associated video files with flight logs based on the t
 
 ![image](https://github.com/user-attachments/assets/da041992-d7b3-42b1-a861-69b099425435)
 
-## 
+## Implementing Video Playback and Other Improvements to map.html
+
+After implementing the video and flight log matching, I needed to give map.html a way to display these videos. I implemented another menu on this screen, in the lower right corner to play the log's matched MP4 video recording (if it exists). It also shows the video's resolution and framerate, because these metrics change based on the user's recording settings. There is also an option to download the file directly!
+
+![image](https://github.com/user-attachments/assets/260c68af-57f3-4f24-aeba-fdd9f1c03ec3)
+
+The video can be made fullscreen, popped-out, or the menu can be collapsed if unneeded. 
