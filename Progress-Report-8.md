@@ -65,3 +65,6 @@ After implementing the video and flight log matching, I needed to give map.html 
 ![image](https://github.com/user-attachments/assets/260c68af-57f3-4f24-aeba-fdd9f1c03ec3)
 
 The video can be made fullscreen, popped-out, or the menu can be collapsed if unneeded. 
+
+![image](https://github.com/user-attachments/assets/0415295c-c4df-4f51-87c1-f85e721bf79b)
+
