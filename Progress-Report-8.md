@@ -68,3 +68,13 @@ The video can be made fullscreen, popped-out, or the menu can be collapsed if un
 
 ![image](https://github.com/user-attachments/assets/0415295c-c4df-4f51-87c1-f85e721bf79b)
 
+
+## State of the Project
+
+With the completion of these steps, the back end and front end components of this project are completely finished (aside from some finishing touches like the safety and about pages which I will do later). These together were the most significant portions of the project, and I can move onto the other (comparatively smaller) aspects, the mobile upload package and the cloud deployment. It has taken a long time to get to this point, but I am confident I am on track to finish this on time.
+
+### Next Steps
+
+* Implement and Document Upload System
+* Create cloud environment and deploy Dronenex.us to it
+* Implement HTML login, either with Apache mod_auth_basic or Lambda function
