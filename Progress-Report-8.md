@@ -1,6 +1,4 @@
-# Progress Report 8 - Fixing remaining issues with Front-end and Back-end and Deploying to Cloud
-
-## Video Processing
+# Progress Report 8 - Fixing remaining issues with Front-end and Back-end
 
 ## Unit Conversions
 
@@ -41,3 +39,23 @@ I also decided to verify whether the max altitude metric was being recorded prop
 ![image](https://github.com/user-attachments/assets/cb839c01-df9b-4e56-b8af-ea5df2853011)
 
 These tests verified that the max altitude metric was being recorded correctly.
+
+## Video Processing
+
+With the log processing effectively finished, I decided to move on to the video processing. Compared to the flight logs and associated metrics, this was much easier to implement. This is because the Potensic Atom stores its videos in MP4 format, which is an extremely common industry-standard video format, meaning that minimal processing is required for this part. The difficult part was getting the web frontend to correctly associate videos with flight logs.
+
+The recording action is independent of takeoff and landing, so it may be impossible to match flights to videos 1:1 if the user does not retrain their usage somewhat. I see no practical way around this, so I have chosen to constrain user behavior somewhat in order to make this issue solvable. For the sake of matching videos to flight logs, I will assume the recording starts near the time of takeoff, and ends near the time of landing. In real-world operation, a video recording may only last for a very small portion of a flight, or a single video may span multiple takeoffs and landings. In the user documentation, the user will be instructed to align their recordings with takeoff and landing as closely as possible.
+
+As long as the videos are recorded with these guidelines, the video files may be matched with flight logs based on video duration (by comparing to flight duration) and creation timestamp (by comparing to landing time). To implement this, I modified dronenex.py to extract metadata from video files that enter the uploads directory, and save it in ```/kml-viewer/public/videos/video-metadata.json``` and then move the video files to the ```/kml-viewer/public/videos/``` directory as well.
+
+![image](https://github.com/user-attachments/assets/5214ce36-90a8-4af9-b8f8-38ff18ea45c8)
+
+Then, modifications were made to ```server.js``` to compare the metadata of the mp4 video files to the metadata of the .kml files in the ```/kml-viewer/kml/``` directory to associate video files with flight logs. It uses an algorithm that chooses a log file based on duration, and if multiple logs are close, it decides based on end time, comparing the video's timestamp to the landing time of the flight logs.
+
+![image](https://github.com/user-attachments/assets/0abefab4-5ad4-4355-ac1f-729b1f537abf)
+
+This method has correctly associated video files with flight logs based on the tests I have done so far. I also modified index.html to show an icon for logs that have an associated video.
+
+![image](https://github.com/user-attachments/assets/da041992-d7b3-42b1-a861-69b099425435)
+
+## 
