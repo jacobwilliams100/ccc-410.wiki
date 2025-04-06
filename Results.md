@@ -60,7 +60,7 @@ To test airspeed conversions, I performed controlled flights at software-limited
 
 Speed test in slow/video mode (2 meters per second or 13.4 miles per hour) - PASSED
 
-![429194953-b907213f-0b41-420c-bf59-ce962743eee7](https://github.com/user-attachments/assets/e823eab6-df0e-4ead-bd9f-1636f2e14a7e)
+![image](https://github.com/user-attachments/assets/ac61a9f7-1dac-4a3c-ac6b-519d5b3bead3)
 
 Speed test in normal mode (10 meters per second or 22.4 miles per hour) - PASSED
 
