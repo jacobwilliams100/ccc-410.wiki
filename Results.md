@@ -87,3 +87,21 @@ I also decided to verify whether the max altitude metric was being processed pro
 These tests verified that the max altitude metric was being processed and converted correctly.
 
 # Testing Results
+
+## Testing different logs and videos for processing accuracy
+
+![image](https://github.com/user-attachments/assets/bcc87da4-6e77-4184-9cf5-96e3082c496e)
+
+So far, PotDroneFlightParser-DNXS has successfully processed three days of flight logs and two videos.
+
+![image](https://github.com/user-attachments/assets/2bab4cd5-ebd9-4b7d-876a-81544222d952)
+
+The current version has processed 35 out of 35 flight logs without errors or anomalies, indicating a 100% success rate so far, but more data needs to be collected to reach an adequate sample size.
+
+![image](https://github.com/user-attachments/assets/31bcdad5-e2b9-4ee8-8a1b-73719a8d66bb)
+
+Of the two videos tested so far, both of them were correctly matched to their associated flights. Similarly, more data must be collected ensure adequate functionality.
+
+![image](https://github.com/user-attachments/assets/18f71c42-ecfd-43ec-b3b2-9d55cfc95b44)
+
+Overall, the frontend and backend are functioning very well and are ready for implementation, but I want to collect more test data to ensure it continues to function properly.
