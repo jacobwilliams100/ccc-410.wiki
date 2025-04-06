@@ -48,7 +48,10 @@ Lastly, the pane can be collapsed if the user does not want to see it.
 
 ![image](https://github.com/user-attachments/assets/c8c4f4cb-890f-4156-82bf-f899803ecddc)
 
-
 # Analytical Results
 
-Testing Results
+## Flight Metrics Testing
+
+Getting the key flight metrics for the flight information pane to work correctly was a serious challenge. 
+
+# Testing Results
