@@ -68,6 +68,9 @@ Speed test in normal mode (10 meters per second or 22.4 miles per hour) - PASSED
 
 Speed test in sport mode (16 meters per second or 35.8 miles per hour) - PASSED
 
+![429195186-43b1e8ad-2b5a-4cc7-818e-ab2d409e72c3](https://github.com/user-attachments/assets/58f3f887-5056-4545-b8cd-ccf6624753c5)
+
+
 In each mode, the max speed recorded during flight closely corresponds to the manufacturer advertised top speed, so I conclude that it is working properly.
 
 I also decided to verify whether the max altitude metric was being processed properly. I performed some short flights where I ascended to 100, 200, and 400 feet, gauged by the controller's indicators to ensure the program was processing the logs correctly.
