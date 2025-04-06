@@ -10,7 +10,7 @@ After figuring this out and implementing the fix, I did some test flights where 
 
 Video mode (2 meters per second or 13.4 miles per hour)
 
-![image](https://github.com/user-attachments/assets/b907213f-0b41-420c-bf59-ce962743eee7)
+![image](https://github.com/user-attachments/assets/417b8360-27df-40f7-9761-076f41cf5217)
 
 Normal mode (10 meters per second or 22.4 miles per hour)
 
