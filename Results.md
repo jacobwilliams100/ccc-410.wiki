@@ -52,6 +52,38 @@ Lastly, the pane can be collapsed if the user does not want to see it.
 
 ## Flight Metrics Testing
 
-Getting the key flight metrics for the flight information pane to work correctly was a serious challenge. 
+Getting the key flight metrics for the flight information pane to work correctly was a serious challenge. After implementing the fix for the double-conversion issue and moving unit conversions to the web front-end, I performed a set of field tests to ensure the conversions were working correctly.
+
+To test airspeed conversions, I performed controlled flights at software-limited speeds to test the backend processing software.
+
+![image](https://github.com/user-attachments/assets/b65b5628-4668-42c3-930a-7cc92af225ba)
+
+Speed test in slow/video mode (2 meters per second or 13.4 miles per hour) - PASSED
+
+![429194953-b907213f-0b41-420c-bf59-ce962743eee7](https://github.com/user-attachments/assets/e823eab6-df0e-4ead-bd9f-1636f2e14a7e)
+
+Speed test in normal mode (10 meters per second or 22.4 miles per hour) - PASSED
+
+![429195054-56183869-da46-43fa-92c4-9de8f393a631](https://github.com/user-attachments/assets/43c46f0b-f9a4-4c95-8bd4-9d0857baba2e)
+
+Speed test in sport mode (16 meters per second or 35.8 miles per hour) - PASSED
+
+In each mode, the max speed recorded during flight closely corresponds to the manufacturer advertised top speed, so I conclude that it is working properly.
+
+I also decided to verify whether the max altitude metric was being processed properly. I performed some short flights where I ascended to 100, 200, and 400 feet, gauged by the controller's indicators to ensure the program was processing the logs correctly.
+
+100 ft - PASSED
+
+![429196339-808580df-daae-4348-bf71-b0c4e5911eb7](https://github.com/user-attachments/assets/1caf2782-37e1-454a-a1db-1e4bc8b419ba)
+
+200 ft - PASSED
+
+![429196625-3d99e142-838a-4f3e-9c50-1c4851028c5c](https://github.com/user-attachments/assets/71cb3d5f-3114-4635-9087-cf2efd27a677)
+
+400 ft - PASSED
+
+![429196692-cb839c01-df9b-4e56-b8af-ea5df2853011](https://github.com/user-attachments/assets/47b8eabb-2842-4fb4-ad03-357cb1d7f188)
+
+These tests verified that the max altitude metric was being processed and converted correctly.
 
 # Testing Results
