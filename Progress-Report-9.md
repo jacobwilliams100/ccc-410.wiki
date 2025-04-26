@@ -1,4 +1,42 @@
-My experiments in setting 
+# Porting Backend and Frontend to AWS cloud
+
+My limited attempts to convert parts of the frontend and backend to more efficient serverless functions and containerized services have not been successful so far, and I am running out of time. However, I still wanted to get a version of Dronenex.us into the cloud as a functioning proof-of-concept, so I decided instead to replicate my testing environment as closely within AWS as an EC2 virtual machine. After some offline testing with different memory and processing configurations, I decided that the AWS EC2 instance type **t2.medium** would me most suitable for this application.
+
+**t2.medium specs:**
+* 2 vCPUs
+* 4 GB RAM
+* Hourly on-demand cost: $0.0464
+
+This instance gives performance similar to a low-end laptop PC (enough for this application) while remaining affordable.
+
+I initially tried exporting my testing VM as a .ova file, uploading it to an AWS S3 Bucket, and importing it as an EC2 Amazon Machine Image (AMI) but I received a warning that the VM's kernel version was unsupported.
+
+![image](https://github.com/user-attachments/assets/ad634c8d-878c-47cd-a7f3-8d377703e30a)
+
+I did not feel confident rebuilding my environment from scratch in a CLI-only environment, so I decided instead to license a minimal build of **Ubuntu 22.04** AMI from SilverLining. This build seemed very similar to the re-implement everything from my testing environment, so I picked it as a necessary convenience. I could have built my own from scratch, but speed is a necessity at this stage
+
+![image](https://github.com/user-attachments/assets/e4fa1753-77c2-41fb-89cd-6d72d230d5c9)
+
+After spinning up the instance, I used RDP to 
+
+
+# Setting up SSL/TLS with Let's Encrypt
+
+First, I finally purchased the dronenex.us domain!
+
+![image](https://github.com/user-attachments/assets/3b799637-d430-4173-85d0-39f2e1016229)
+
+Next, I configure the DNS from the domain provider
+
+![image](https://github.com/user-attachments/assets/c25080f2-6af7-4d10-90b7-1a3e6d548e48)
+
+![image](https://github.com/user-attachments/assets/2ff09513-d290-4a0f-8e8e-34f6dc36be8f)
+
+![image](https://github.com/user-attachments/assets/78be94df-e786-4445-a4eb-6c255a0dd9f1)
+
+![image](https://github.com/user-attachments/assets/8460f2a9-c439-40fd-bae2-4487f38ee936)
+
+![image](https://github.com/user-attachments/assets/901d94e6-d04d-46fb-bdf7-cac8145c3280)
 
 # New Web Pages: About and Safety
 
