@@ -45,12 +45,13 @@ This line in dronenex.py must be adjusted to match the user running the program.
 
 ![image](https://github.com/user-attachments/assets/5fe15eb3-40c4-42d2-8781-b55af693569a)
 
-Starting the backend
+Starting the frontend
 
 ![image](https://github.com/user-attachments/assets/458e363d-99c3-4c30-9ee8-7b2fd6ce8b7a)
 
-
 # Setting up SSL/TLS with NameCheap and Let's Encrypt
+
+The main point of putting Dronenex.us in the cloud was to make it accessible from anywhere. While technically I could have stopped here and just opened port 3000 for web access, I wanted to make this a little more legitimate, and decided to set up SSL/TLS for encrypted web traffic with 
 
 First, I finally purchased the dronenex.us domain!
 
