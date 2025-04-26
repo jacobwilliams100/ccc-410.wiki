@@ -83,4 +83,16 @@ safety.html includes a set of ethical and legal rules for flying drones safely a
 
 ![image](https://github.com/user-attachments/assets/a5cce65c-923b-4402-9b02-7721e219ccd5)
 
+# Login System
 
+Because drone logs and videos contain poeple, places, objects, and locations that could qualify as personally-identifiable information, I decided to implement a login system for the web frontend. This involved the creation of a new page **login.html** that takes user input and authenticates the user using the **express-session** hadndle it. This way, users cannot access site content until they authenticate by logging in.
+
+![image](https://github.com/user-attachments/assets/8211711b-103d-4d96-baec-4f84bc26097e)
+
+# Upload System
+
+Unfortunately, the Potensic Atom controller App PotensicPro does not store logs in the Android phone filesystem directory that I thought it did, and it stores them in a location that is inaccessible without a rooted phone. This makes my plan to implement automatic upload of new flight logs unfeasible at the moment. However, I still want Dronenex.us to fully function end-to-end, so I decided instead to implement a system where the user can manually upload their flight logs and videos to the frontend for processing.
+
+# State of the Project
+
+With the implementation and testing of these features, Dronenex.us is complete.
