@@ -1,21 +1,17 @@
 My experiments in setting 
 
-Exporting the test environment VM from VMWare Workstation as OVA
+# New Web Pages: About and Safety
 
-![image](https://github.com/user-attachments/assets/4235cc31-dc2f-44f9-ab25-a6a3561750e7)
+For this report, I fleshed out the auxiliary pages **about.html** and **safety.html** and enabled the links between the pages. These pages do not add any functionality to the website, but they contain information that I believe is important to the project and should be included in an easily-accessible place.
 
-Creating an S3 Bucket for importing the OVA
+about.html includes some brief statements about the purpose of the project, the creator's inspiration, and some messages of thanks to the creators of the hardware and software that made Dronenex.us possible.
 
-![image](https://github.com/user-attachments/assets/e72f2abd-9522-46d5-bc80-5a0a946afec8)
+![image](https://github.com/user-attachments/assets/2ea698c0-aa0c-4ac1-afa9-6e7251a4c5e3)
 
-![image](https://github.com/user-attachments/assets/ca473951-1b7c-4ac6-8876-6dad612a3987)
+safety.html includes a set of ethical and legal rules for flying drones safely and keeping the pilot out of trouble. Bad pilot behavior reflects poorly on the drone community, so I decided this was worth including. It also includes a link to an external, unaffiliated site for finding locations to fly ultralight drones legally.
 
-Uploading OVA file to AWS
+![image](https://github.com/user-attachments/assets/f8c0f232-2402-4136-8f97-77269c324cb3)
 
-![image](https://github.com/user-attachments/assets/d4f5fdc8-47f2-45ef-a1b6-84c8493abacf)
+![image](https://github.com/user-attachments/assets/a5cce65c-923b-4402-9b02-7721e219ccd5)
 
-Creating EC2 Image from OVA file
 
-![image](https://github.com/user-attachments/assets/4f096b3f-f022-4a1c-9bb7-e78b7d6b2c14)
-
-![image](https://github.com/user-attachments/assets/d0461d2a-4cb9-4462-975c-48f7dbd92e94)
