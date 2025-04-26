@@ -45,19 +45,19 @@ This line in dronenex.py must be adjusted to match the user running the program.
 
 ![image](https://github.com/user-attachments/assets/5fe15eb3-40c4-42d2-8781-b55af693569a)
 
-Starting the frontend
+Starting the frontend.
 
 ![image](https://github.com/user-attachments/assets/458e363d-99c3-4c30-9ee8-7b2fd6ce8b7a)
 
 # Setting up SSL/TLS with NameCheap and Let's Encrypt
 
-The main point of putting Dronenex.us in the cloud was to make it accessible from anywhere. While technically I could have stopped here and just opened port 3000 for web access, I wanted to make this a little more legitimate, and decided to set up SSL/TLS for encrypted web traffic with 
+The main point of putting Dronenex.us in the cloud was to make it accessible from anywhere. While technically I could have stopped here and just opened port 3000 for web access, I wanted to make this a little more legitimate, and decided to set up SSL/TLS for encrypted web traffic with a custom domain name. I always wanted my own website.
 
-First, I finally purchased the dronenex.us domain!
+First, I finally purchased the dronenex.us domain! While Amazon offers domain registrar services in the form of Route 53, NameCheap offered me a better price, easier configuration, and faster route propagation.
 
 ![image](https://github.com/user-attachments/assets/3b799637-d430-4173-85d0-39f2e1016229)
 
-Next, I configure the DNS from the domain provider
+Next, I configure the DNS from NameCheap's management interface.
 
 ![image](https://github.com/user-attachments/assets/c25080f2-6af7-4d10-90b7-1a3e6d548e48)
 
