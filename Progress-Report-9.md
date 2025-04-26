@@ -59,7 +59,7 @@ First, I finally purchased the dronenex.us domain! While Amazon offers domain re
 
 Next, I configure the DNS from NameCheap's management interface.
 
-![image](https://github.com/user-attachments/assets/c25080f2-6af7-4d10-90b7-1a3e6d548e48)
+![image](https://github.com/user-attachments/assets/8a736c9c-a110-47c9-ba33-f48ffa5e0fc9)
 
 ![image](https://github.com/user-attachments/assets/2ff09513-d290-4a0f-8e8e-34f6dc36be8f)
 
