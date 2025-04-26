@@ -13,3 +13,9 @@ Creating an S3 Bucket for importing the OVA
 Uploading OVA file to AWS
 
 ![image](https://github.com/user-attachments/assets/d4f5fdc8-47f2-45ef-a1b6-84c8493abacf)
+
+Creating EC2 Image from OVA file
+
+![image](https://github.com/user-attachments/assets/4f096b3f-f022-4a1c-9bb7-e78b7d6b2c14)
+
+![image](https://github.com/user-attachments/assets/d0461d2a-4cb9-4462-975c-48f7dbd92e94)
