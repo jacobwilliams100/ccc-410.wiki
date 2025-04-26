@@ -17,10 +17,40 @@ I did not feel confident rebuilding my environment from scratch in a CLI-only en
 
 ![image](https://github.com/user-attachments/assets/e4fa1753-77c2-41fb-89cd-6d72d230d5c9)
 
-After spinning up the instance, I used RDP to 
+I spin up this instance on a t2.medium.
+
+![image](https://github.com/user-attachments/assets/d4301a5d-d200-425a-991b-a831c6436f58)
+
+And I configure security rules to allow only HTTPS (for web access) and RDP (so I can configure it remotely). After configuring, I will be disabling RDP access.
+
+![image](https://github.com/user-attachments/assets/2ee6e40f-91c5-4823-9ec0-7d1cecb9a586)
+
+After spinning up the instance, I used Remote Desktop to connect in and begin configuring the instance to replicate my test environment.
+
+![image](https://github.com/user-attachments/assets/94c6e609-b100-451c-8729-ec8dd8d67a54)
+
+Installing Python 3.11 and other prerequisites.
+
+![image](https://github.com/user-attachments/assets/07124594-2bd7-4e43-a7ee-091f62f4b91f)
+
+Moving frontend and backend to cloud VM using Google Drive.
+
+![image](https://github.com/user-attachments/assets/ecf27678-29e3-4493-ba13-9761b5b63b6b)
+
+Installing and starting python backend.
+
+![image](https://github.com/user-attachments/assets/1dcf723c-3962-4b21-b85e-aed4205f7457)
+
+This line in dronenex.py must be adjusted to match the user running the program. 
+
+![image](https://github.com/user-attachments/assets/5fe15eb3-40c4-42d2-8781-b55af693569a)
+
+Starting the backend
+
+![image](https://github.com/user-attachments/assets/458e363d-99c3-4c30-9ee8-7b2fd6ce8b7a)
 
 
-# Setting up SSL/TLS with Let's Encrypt
+# Setting up SSL/TLS with NameCheap and Let's Encrypt
 
 First, I finally purchased the dronenex.us domain!
 
