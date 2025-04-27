@@ -55,7 +55,7 @@ The main point of putting Dronenex.us in the cloud was to make it accessible fro
 
 First, I finally purchased the dronenex.us domain! While Amazon offers domain registrar services in the form of Route 53, NameCheap offered me a better price, easier configuration, and faster route propagation.
 
-![image](https://github.com/user-attachments/assets/3b799637-d430-4173-85d0-39f2e1016229)
+![image](https://github.com/user-attachments/assets/79c509ba-b4a7-4315-b6ec-93eb2425d4ed)
 
 Next, I configure the DNS from NameCheap's management interface.
 
