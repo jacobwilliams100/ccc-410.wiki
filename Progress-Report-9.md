@@ -85,14 +85,16 @@ safety.html includes a set of ethical and legal rules for flying drones safely a
 
 # Login System
 
-Because drone logs and videos contain poeple, places, objects, and locations that could qualify as personally-identifiable information, I decided to implement a login system for the web frontend. This involved the creation of a new page **login.html** that takes user input and authenticates the user using the **express-session** hadndle it. This way, users cannot access site content until they authenticate by logging in.
+Because drone logs and videos contain poeple, places, objects, and locations that could qualify as personally-identifiable information, I decided to implement a login system for the web frontend. This involved the creation of a new page **login.html** that takes user input and authenticates the user using the **express-session** plugin too handle it. This way, users cannot access site content until they authenticate by logging in.
 
 ![image](https://github.com/user-attachments/assets/8211711b-103d-4d96-baec-4f84bc26097e)
 
 # Upload System
 
-Unfortunately, the Potensic Atom controller App PotensicPro does not store logs in the Android phone filesystem directory that I thought it did, and it stores them in a location that is inaccessible without a rooted phone. This makes my plan to implement automatic upload of new flight logs unfeasible at the moment. However, I still want Dronenex.us to fully function end-to-end, so I decided instead to implement a system where the user can manually upload their flight logs and videos to the frontend for processing.
+Unfortunately, the Potensic Atom controller App PotensicPro does not store logs in the Android phone filesystem directory that I thought it did, and it stores them in a location that is inaccessible without a rooted phone. This makes my plan to implement automatic upload of new flight logs unfeasible at the moment. However, I still want Dronenex.us to fully function end-to-end, so I decided instead to implement a system where the user can manually upload their flight logs and videos to the frontend for processing. The page **upload.html** uses **multer** to transfer uploaded files to the ```/home/user/uploads``` directory which PotDroneFlightParser-DNXS watches for incoming new files.
+
+![image](https://github.com/user-attachments/assets/ce3865c4-e503-4ff5-a810-7ee8cfa09532)
 
 # State of the Project
 
-With the implementation and testing of these features, Dronenex.us is complete.
+With the implementation and testing of these features, Dronenex.us is complete. At least for the purposes of this class. Despite having to make some comprpmises at various stages, the end result achieves most of what I originally set out to do. As it stands, Dronenex.us handles the full end-to-end process of uploading logs and videos, processing them in the backend, and making them viewable in a convenient and secure web interface.
