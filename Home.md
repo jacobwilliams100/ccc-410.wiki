@@ -27,3 +27,17 @@
 ### [Progress Report 4 - AWS Cloud Deployment Test](https://github.com/jacobwilliams100/ccc-410/wiki/Progress-Report-4)
 
 ### [Methodology](https://github.com/jacobwilliams100/ccc-410/wiki/Methodology)
+
+# Start of 2nd semester: CCC-412
+
+### [Progress Report 5 - Dynamic Loading of KML files](https://github.com/jacobwilliams100/ccc-410/wiki/Progress-Report-5)
+
+### [Progress Report 6 - Automatic Processing of Flight Logs](https://github.com/jacobwilliams100/ccc-410/wiki/Progress-Report-6)
+
+### [Progress Report 7 - Improvements to Web Frontend](https://github.com/jacobwilliams100/ccc-410/wiki/Progress-Report-7)
+
+### [Progress Report 8 - Fixing Assorted Issues, Video Playback](https://github.com/jacobwilliams100/ccc-410/wiki/Progress-Report-8)
+
+### [Progress Report 9 - Cloud Deployment, SSL/TLS + Domain Setup, Authentication, Upload Page](https://github.com/jacobwilliams100/ccc-410/wiki/Progress-Report-9)
+
+### [Results (Draft)](https://github.com/jacobwilliams100/ccc-410/wiki/Results)
